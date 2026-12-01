@@ -1,0 +1,47 @@
+
+SAR BREAKOUT SCAN
+==============================================================================
+Scanned 6211 · with data 6211 · passed filters 1257  (2026-12-01T10:12:35+00:00)
+MARKET:  SPY 10<20 ✗ · QQQ 10<20 ✗  ->  UNFAVORABLE — expect a lower win rate
+
+YOUR POSITIONS (2)
+------------------------------------------------------------------------------
+  NTSK   STOPPED      121 sh  last    28.64   +8.6R  +$1,068
+           Stop 18.78 was hit on 2026-10-16. Close the position if your broker hasn't already.
+  NBIS   STOPPED        7 sh  last    95.33   -9.6R  -$1,106
+           Stop 237.00 was hit on 2026-10-07. Close the position if your broker hasn't already.
+
+BREAKOUTS (0)
+------------------------------------------------------------------------------
+  none today
+
+COILING — setup formed, not yet broken out (3)
+------------------------------------------------------------------------------
+  TICKER   PREP    ALERT >    GAP  RUN-UP   ADR   10 SMA  FLAGS
+  NTSK     38/50      28.84  -0.7%     90%  8.4%    24.99  EARNINGS 1d
+  RPD      35/50      17.71  -2.4%     74%  8.6%    15.46
+  ALEC     42/50       2.84   0.0%     24%  9.5%     2.58  LOW-PRICED
+
+WIDE STOP — watch only (1): broke out, but the stop is farther than a normal day
+------------------------------------------------------------------------------
+  BLMN       77  entry 11.67  stop 10.64  (1.3x ADR)
+
+SKIPPED — COUNTER-TREND (12): scored well, but not in a long-term uptrend
+------------------------------------------------------------------------------
+  RETO       82  50 SMA falling; below the 200 SMA; -97% from 52-week high
+  SLGL       81  50 SMA falling
+  NAVN       80  50 SMA falling
+  APUS       77  50 SMA falling; below the 200 SMA; -93% from 52-week high
+  CBIO       77  50 SMA falling; -31% from 52-week high
+  MNDR       77  50 SMA falling; below the 200 SMA; -91% from 52-week high
+  SHAK       76  -25% from 52-week high
+  TNGX       65  50 SMA falling
+  MLTX       64  50 SMA falling; below the 200 SMA; -41% from 52-week high
+  ELVN       59  50 SMA falling
+  RARE       55  50 SMA falling; below the 200 SMA; -54% from 52-week high
+  TRVI       49  50 SMA falling
+
+FLAGS: EARNINGS = report within the next few days (gap risk) · WIDE STOP = stop farther than
+one normal day's range (size down or skip) · LOW-PRICED = under $5.
+Rules-based rating only — not a trade signal. Verify each chart before acting.
+
