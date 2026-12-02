@@ -1,69 +1,69 @@
 
 SAR BACKTEST
 ==========================================================================================
-6239 tickers · period 3y · generated 2026-11-01T18:46:49+00:00
+6204 tickers · period 3y · generated 2026-12-02T12:18:30+00:00
 
 PLAIN ENGLISH (entries at the close, all trades)
 ------------------------------------------------------------------------------------------
-  Out of 2177 trades, 32% made money.
+  Out of 2092 trades, 32% made money.
   Winners averaged +2.0R, losers -0.8R (R = what you risked; at 1% risk, 1R = 1% of the account).
-  On average each trade made +0.08R. Positive = the rules made money over this period.
-  Worst losing streak: 30 in a row. Worst account drop at 1% risk: 72%.
+  On average each trade made +0.06R. Positive = the rules made money over this period.
+  Worst losing streak: 20 in a row. Worst account drop at 1% risk: 70%.
   8% of trades reached the 5R partial. Average hold: 7 trading days.
 
 THE QUESTIONS THAT DECIDE THE NEXT RULE CHANGES
 ------------------------------------------------------------------------------------------
                            TRADES    WIN%  AVG WIN AVG LOSS   EXP R     PF  STREAK  MAX DD
-  Live rules (close)          506     28%    +3.79    -1.09   +0.28   1.36      21     43%
-    + RS 80+                  430     28%    +3.67    -1.08   +0.25   1.32      19     41%
-    + hot group               129     26%    +4.01    -1.12   +0.19   1.23      17     20%
-    + RS leader & hot group    126     25%    +3.90    -1.12   +0.15   1.18      17     22%
-    + favorable regime only    363     25%    +4.10    -1.07   +0.22   1.27      19     35%
-  Live rules, intraday entry   1249     17%    +4.15    -1.08   -0.18   0.80      37     96%
-    + RS 80+                 1070     18%    +4.29    -1.07   -0.13   0.85      36     92%
-    + hot group               330     21%    +5.97    -1.14   +0.33   1.36      35     44%
-  Intraday false breaks (closed back inside the base, counted as -1R): 630 of 1252 (50%).
+  Live rules (close)          486     28%    +3.51    -1.09   +0.19   1.24      21     42%
+    + RS 80+                  413     29%    +3.53    -1.09   +0.23   1.30      19     39%
+    + hot group               128     26%    +4.01    -1.10   +0.22   1.27      19     21%
+    + RS leader & hot group    125     26%    +3.91    -1.10   +0.18   1.22      18     20%
+    + favorable regime only    339     24%    +3.71    -1.07   +0.09   1.11      19     35%
+  Live rules, intraday entry   1200     17%    +4.23    -1.08   -0.19   0.79      37     96%
+    + RS 80+                 1058     18%    +4.31    -1.07   -0.13   0.86      36     91%
+    + hot group               320     21%    +6.02    -1.14   +0.36   1.39      20     44%
+  Intraday false breaks (closed back inside the base, counted as -1R): 606 of 1202 (50%).
 
 DETAIL (close entries)
 ------------------------------------------------------------------------------------------
                            TRADES    WIN%  AVG WIN AVG LOSS   EXP R     PF  STREAK  MAX DD
-  All trades                 2177     32%    +2.04    -0.84   +0.08   1.15      30     72%
+  All trades                 2092     32%    +1.97    -0.84   +0.06   1.11      20     70%
 
   By score
   65-74                         —
-  75-84                      1580     32%    +2.13    -0.86   +0.09   1.15      23     61%
-  85+                         597     33%    +1.83    -0.80   +0.07   1.13      13     31%
+  75-84                      1518     32%    +2.02    -0.86   +0.06   1.10      15     59%
+  85+                         574     33%    +1.84    -0.79   +0.07   1.14      13     31%
 
   By relative strength at entry
-  RS 80+ (leaders)           1859     33%    +1.98    -0.84   +0.09   1.16      19     70%
-  RS 50-79                     55     29%    +3.08    -0.69   +0.41   1.83       7      6%
+  RS 80+ (leaders)           1824     33%    +1.95    -0.84   +0.08   1.14      19     68%
+  RS 50-79                     53     32%    +3.01    -0.67   +0.51   2.11       7      6%
   RS under 50                   2     50%    +2.49    -1.00   +0.75   2.49       1      1%
 
   By industry group strength at entry
-  Hot group (80+)             592     32%    +2.02    -0.86   +0.08   1.13      18     45%
-  Other groups               1310     33%    +2.01    -0.82   +0.11   1.20      16     52%
-  Group unknown               275     27%    +2.31    -0.90   -0.03   0.96      30     37%
+  Hot group (80+)             569     33%    +2.09    -0.87   +0.11   1.19      15     41%
+  Other groups               1297     33%    +1.94    -0.82   +0.09   1.16      15     52%
+  Group unknown               226     24%    +1.81    -0.88   -0.23   0.66      14     50%
 
   By long-term trend (50/200 SMA + near 52-week high)
-  uptrend                    2106     32%    +1.98    -0.84   +0.07   1.12      26     71%
+  uptrend                    2032     32%    +1.99    -0.84   +0.07   1.13      20     70%
   counter-trend                 —
 
   By market (SPY 10 vs 20 SMA at entry)
-  favorable                  1620     31%    +2.10    -0.84   +0.08   1.15      30     67%
-  unfavorable                 557     34%    +1.89    -0.86   +0.08   1.14      28     50%
+  favorable                  1513     31%    +2.02    -0.83   +0.06   1.10      30     66%
+  unfavorable                 579     34%    +1.86    -0.87   +0.07   1.12      28     48%
 
   By stop width
-  stop <= 1 ADR               506     28%    +3.79    -1.09   +0.28   1.36      21     43%
-  stop > 1 ADR               1671     33%    +1.60    -0.76   +0.02   1.05      23     56%
+  stop <= 1 ADR               486     28%    +3.51    -1.09   +0.19   1.24      21     42%
+  stop > 1 ADR               1606     33%    +1.58    -0.76   +0.02   1.04      24     54%
 
 DETAIL (intraday entries, live rules)
 ------------------------------------------------------------------------------------------
                            TRADES    WIN%  AVG WIN AVG LOSS   EXP R     PF  STREAK  MAX DD
-  RS 80+ (leaders)           1070     18%    +4.29    -1.07   -0.13   0.85      36     92%
+  RS 80+ (leaders)           1058     18%    +4.31    -1.07   -0.13   0.86      36     91%
   RS 50-79                     53     11%    +3.10    -1.28   -0.78   0.31      11     35%
   RS under 50                   1      0%    +0.00    -1.00   -1.00   0.00       1      1%
-    closed on 1.3x+ volume    337     29%    +4.62    -1.10   +0.58   1.75      11     23%
-    closed on light volume    912     13%    +3.74    -1.07   -0.47   0.50      45     99%
+    closed on 1.3x+ volume    321     29%    +4.91    -1.10   +0.64   1.82      11     23%
+    closed on light volume    879     12%    +3.66    -1.07   -0.49   0.48      45     99%
 
 CAVEATS: today's ticker list only (survivorship bias); close fills exact, intraday fills
 approximated from daily bars with 0.2% slippage; no commissions; trades across tickers
@@ -74,33 +74,33 @@ walk-forward tested (run with --split-date to check a filter out-of-sample befor
 
 EXPERIMENTS — same live-rules setups, different exits/entries
 ==========================================================================================
-  TRAIN = trades before 2026-02-19 · TEST = 2026-02-19 onward (judge by TEST)
+  TRAIN = trades before 2026-03-03 · TEST = 2026-03-03 onward (judge by TEST)
                                          TRADES  WIN% AVG WIN  EXP R    PF  TRAIN R  TEST R  VERDICT
-  Current rules                             506   28%   +3.79  +0.28  1.36    +0.19   +0.46  baseline
-  Partial at 3R (1/3 size)                  506   30%   +3.22  +0.22  1.30    +0.14   +0.39  no improvement
-  Breakeven stop at +2R                     509   25%   +4.11  +0.28  1.38    +0.19   +0.45  no improvement
-  Time stop: 10 days, <+1R                  509   28%   +3.74  +0.29  1.37    +0.19   +0.48  better in TEST only
-  Trail 20 SMA after partial                505   28%   +4.00  +0.34  1.44    +0.27   +0.48  BETTER in both halves
-  Trail 20 SMA from day 1                   497   25%   +5.04  +0.45  1.54    +0.44   +0.45  no improvement
-  Combo: 3R partial+20 SMA+time             507   31%   +3.48  +0.33  1.43    +0.29   +0.40  no improvement
-  Intraday + cut at close if unconfirmed   1368   35%   +1.62  +0.18  1.45    +0.13   +0.27  no improvement
-  Intraday+cut + 20 SMA after partial      1364   35%   +1.62  +0.17  1.44    +0.15   +0.22  no improvement
-  Intraday+cut + 20 SMA from day 1         1360   34%   +1.65  +0.16  1.40    +0.14   +0.21  no improvement
-  Intraday+cut + gap>5%: wait for pullback   1361   35%   +1.56  +0.16  1.42    +0.14   +0.21  no improvement
+  Current rules                             486   28%   +3.51  +0.19  1.24    +0.02   +0.52  baseline
+  Partial at 3R (1/3 size)                  486   30%   +3.00  +0.15  1.20    -0.00   +0.45  no improvement
+  Breakeven stop at +2R                     487   24%   +3.81  +0.19  1.26    +0.02   +0.53  BETTER in both halves
+  Time stop: 10 days, <+1R                  489   28%   +3.46  +0.20  1.25    +0.02   +0.54  better in TEST only
+  Trail 20 SMA after partial                485   28%   +3.72  +0.25  1.32    +0.10   +0.55  BETTER in both halves
+  Trail 20 SMA from day 1                   478   25%   +4.65  +0.31  1.37    +0.21   +0.51  no improvement
+  Combo: 3R partial+20 SMA+time             487   31%   +3.14  +0.21  1.28    +0.09   +0.46  no improvement
+  Intraday + cut at close if unconfirmed   1310   35%   +1.65  +0.18  1.45    +0.10   +0.31  no improvement
+  Intraday+cut + 20 SMA after partial      1306   35%   +1.65  +0.17  1.43    +0.13   +0.25  no improvement
+  Intraday+cut + 20 SMA from day 1         1302   34%   +1.67  +0.16  1.40    +0.12   +0.24  no improvement
+  Intraday+cut + gap>5%: wait for pullback   1303   35%   +1.59  +0.16  1.41    +0.11   +0.25  no improvement
 
   Adopt a change only if it says BETTER in both halves AND the gain is more than ~0.03R.
 
 CHECKLIST REFINEMENTS — points in the score, same live rules (close entries)
 ==========================================================================================
-  TRAIN = before 2026-02-24 · TEST = 2026-02-24 onward. Each refinement adds/subtracts 5 points; a trade
+  TRAIN = before 2026-03-05 · TEST = 2026-03-05 onward. Each refinement adds/subtracts 5 points; a trade
   is taken if the new score >= 75. Re-weighted steps are fitted on TRAIN only, judged on TEST.
                                        TRADES  WIN%  EXP R  TRAIN R  TEST R  VERDICT
-  Current checklist                       455   28%  +0.30    +0.16   +0.59  baseline
-  Closing range (top 25%) ±5              532   26%  +0.11    -0.01   +0.36  no improvement
-  Base length 2-8 weeks ±5                667   24%  +0.05    +0.02   +0.11  no improvement
-  Steady run-up (no spike) ±5             634   26%  +0.11    +0.01   +0.31  no improvement
-  All three refinements ±5                886   25%  +0.06    +0.02   +0.13  no improvement
-  Re-weighted steps (14, 14, 3, 18, 19, 19, 13)    468   27%  +0.24    +0.09   +0.54  no improvement
+  Current checklist                       436   28%  +0.19    -0.04   +0.66  baseline
+  Closing range (top 25%) ±5              510   27%  +0.11    -0.03   +0.43  no improvement
+  Base length 2-8 weeks ±5                645   24%  -0.03    -0.12   +0.16  no improvement
+  Steady run-up (no spike) ±5             610   26%  +0.06    -0.10   +0.36  no improvement
+  All three refinements ±5                850   25%  -0.02    -0.12   +0.19  no improvement
+  Re-weighted steps (13, 13, 6, 17, 18, 18, 15)    364   28%  +0.14    -0.04   +0.53  no improvement
   (Intraday trades that opened >5% above the trigger: 17, +1.22R each. The 'gap>5%: wait for pullback' rule is in the EXPERIMENTS table above.)
 
   To switch on a refinement that says BETTER in both halves: set its number to 5 in
@@ -111,40 +111,40 @@ MARKET REGIME — does market health change results?  (Intraday + cut at close i
   Breadth = % of all stocks above their 50-day average. VIX = market fear gauge.
                                      TRADES   WIN%   EXP R   MAX DD
   By fear level
-  VIX under 16 (calm)                   592    34%   +0.09      29%
-  VIX 16-22                             693    37%   +0.31      15%
-  VIX 22-30 (nervous)                    80    28%   -0.25      24%
+  VIX under 16 (calm)                   522    33%   +0.06      29%
+  VIX 16-22                             701    37%   +0.31      15%
+  VIX 22-30 (nervous)                    84    27%   -0.21      24%
   VIX 30+ (fear)                          3     0%   -0.59       2%
   By breadth
-  Breadth 60%+ (healthy)                472    40%   +0.48      18%
-  Breadth 40-60%                        782    34%   +0.04      39%
-  Breadth under 40% (weak)              114    25%   -0.09      15%
+  Breadth 60%+ (healthy)                463    39%   +0.47      18%
+  Breadth 40-60%                        733    33%   +0.03      39%
+  Breadth under 40% (weak)              114    25%   -0.06      15%
   By SPY trend (10 vs 20 SMA)
-  SPY 10 above 20                      1052    36%   +0.16      33%
-  SPY 10 below 20                       316    32%   +0.23      18%
+  SPY 10 above 20                       979    35%   +0.15      36%
+  SPY 10 below 20                       331    33%   +0.26      18%
 
   SIZING RULE TESTED: full size if breadth 60%+ and SPY up; half size if breadth 40-60% or SPY down;
   no new trades if breadth under 40%.
                                      TRADES  R per 1R risked  TOTAL R  WORST DROP
-  Flat size (now)                      1368            +0.18     +244         36R
-  Regime-scaled size                   1254            +0.26     +224         21R
-  TRAIN (before 2026-02-25): flat +0.13 vs scaled +0.17   TEST: flat +0.28 vs scaled +0.47
+  Flat size (now)                      1310            +0.18     +232         36R
+  Regime-scaled size                   1196            +0.26     +213         24R
+  TRAIN (before 2026-03-20): flat +0.09 vs scaled +0.15   TEST: flat +0.34 vs scaled +0.51
   VERDICT: BETTER in both halves — worth adopting
 
-MONTE CARLO — 5,000 reshuffles of 1,368 trades (Intraday + cut at close if unconfirmed)
+MONTE CARLO — 5,000 reshuffles of 1,310 trades (Intraday + cut at close if unconfirmed)
 ==========================================================================================
   Over the next 200 trades:
     Longest losing streak: typical 10, bad luck 12, worst 1-in-20 16
     Biggest account drop at 0.5% risk: typical 7%, bad luck 10%, worst 1-in-20 14%
-    Biggest account drop at 1% risk:   typical 14%, bad luck 18%, worst 1-in-20 26%
+    Biggest account drop at 1% risk:   typical 15%, bad luck 19%, worst 1-in-20 27%
 
   AFTER N TRADES   CHANCE DOWN  WORST 5%  TYPICAL  BEST 5%   (avg R per trade)
-  10                       50%     -0.52    +0.00    +1.54
-  20                       42%     -0.39    +0.07    +1.24
-  30                       40%     -0.32    +0.09    +1.08
-  50                       33%     -0.23    +0.11    +0.84
-  100                      22%     -0.13    +0.14    +0.61
-  200                      13%     -0.06    +0.16    +0.48
+  10                       50%     -0.54    -0.00    +1.55
+  20                       45%     -0.40    +0.05    +1.23
+  30                       39%     -0.32    +0.08    +1.03
+  50                       33%     -0.24    +0.11    +0.84
+  100                      23%     -0.14    +0.14    +0.62
+  200                      13%     -0.07    +0.16    +0.48
 
   EARLY WARNING: if your real avg R after 30+ trades is below the WORST 5% number for that
   many trades, results are worse than bad luck explains. Pause and recheck the rules.
