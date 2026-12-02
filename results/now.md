@@ -1,7 +1,7 @@
 # SAR — current snapshot
 
-- **Snapshot taken:** Wed Dec 2, 3:34 AM PT (market closed, prices are the latest close)
-- **Nightly scan used for levels:** Tue Dec 1, 2:12 AM PT
+- **Snapshot taken:** Wed Dec 2, 9:03 AM PT (MARKET OPEN, prices are live)
+- **Nightly scan used for levels:** Wed Dec 2, 9:03 AM PT
 - **Last intraday check:** none today
 
 ## Market
@@ -14,8 +14,8 @@
 
 | Ticker | Shares | Entry | Now | Day low | R now | P&L | Stop | Exit line | Status |
 |---|---|---|---|---|---|---|---|---|---|
-| NTSK | 121 | 19.81 | **27.69** | 26.60 | +7.65R | +953 | 18.78 | 10 SMA 24.99 | STOPPED |
-| NBIS | 7 | 253.38 | **103.64** | 97.70 | -9.14R | -1,048 | 237.00 | 10 SMA 95.32 | STOP HIT today (low 97.70 ≤ 237.00) |
+| NTSK | 121 | 19.81 | **27.37** | 26.72 | +7.34R | +915 | 18.78 | 10 SMA 25.57 | STOPPED |
+| NBIS | 7 | 253.38 | **101.56** | 98.43 | -9.27R | -1,063 | 237.00 | 10 SMA 94.98 | STOP HIT today (low 98.43 ≤ 237.00) |
 
 ## Breakouts (from last night's scan, priced now)
 
@@ -25,9 +25,7 @@ None.
 
 | Ticker | Now | Trigger | Away | Day high | Vol pace | Status |
 |---|---|---|---|---|---|---|
-| ALEC | **2.80** | 2.84 | 1.4% | 2.94 | 1.23x | Waiting |
-| RPD | **17.19** | 17.71 | 3.0% | 17.23 | 0.71x | Waiting |
-| NTSK | **27.69** | 28.84 | 4.2% | 28.47 | 1.59x | Waiting |
+| TNGX | **25.75** | 26.41 | 2.5% | 26.26 | 0.37x | Waiting |
 
 ---
 Rules-based summary, not a trade signal. Check each chart before acting.
