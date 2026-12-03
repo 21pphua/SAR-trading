@@ -1,0 +1,55 @@
+
+SAR BREAKOUT SCAN
+==============================================================================
+Scanned 6207 · with data 6187 · passed filters 1239  (2026-12-03T21:13:19+00:00)
+MARKET:  SPY 10<20 ✗ · QQQ 10<20 ✗  ->  UNFAVORABLE — expect a lower win rate
+
+YOUR POSITIONS (2)
+------------------------------------------------------------------------------
+  NTSK   STOPPED      121 sh  last    28.32   +8.3R  +$1,030
+           Stop 18.78 was hit on 2026-10-16. Close the position if your broker hasn't already.
+  NBIS   STOPPED        7 sh  last   102.32   -9.2R  -$1,057
+           Stop 237.00 was hit on 2026-10-07. Close the position if your broker hasn't already.
+
+BREAKOUTS (0)
+------------------------------------------------------------------------------
+  none today
+
+COILING — setup formed, not yet broken out (10)
+------------------------------------------------------------------------------
+  TICKER   PREP    ALERT >    GAP  RUN-UP   ADR   10 SMA  FLAGS
+  KOD      43/50     120.50  -0.1%    219%  7.0%   109.32
+  RPD      37/50      17.82  -1.1%     74%  8.5%    16.11
+  PRCH     35/50      22.66  -1.8%     35%  5.1%    21.35
+  VIA      35/50      48.36  -1.4%     43%  6.6%    46.57
+  TENB     39/50      50.05  -0.3%     72%  6.9%    46.20  WIDE STOP 1.0xADR
+  NAVN     44/50      29.67  -0.0%     40%  6.1%    26.92  EARNINGS 5d
+  TNGX     46/50      27.00  -2.3%     28%  7.9%    24.34
+  SRZN     44/50      33.75  -1.1%    108%  7.1%    31.53
+  VEON     39/50      83.38  -2.7%     36%  5.4%    79.12
+  ALEC     44/50       2.94  -0.3%     24%  9.4%     2.64  LOW-PRICED
+
+WIDE STOP — watch only (2): broke out, but the stop is farther than a normal day
+------------------------------------------------------------------------------
+  BB         78  entry 10.63  stop 9.89  (1.1x ADR)
+  SI         77  entry 23.83  stop 20.87  (1.9x ADR)
+
+SKIPPED — COUNTER-TREND (17): scored well, but not in a long-term uptrend
+------------------------------------------------------------------------------
+  PBLS       84  50 SMA falling
+  ELVN       82  50 SMA falling
+  MWH        79  -35% from 52-week high
+  PTRN       78  50 SMA falling
+  RETO       78  50 SMA falling; below the 200 SMA; -93% from 52-week high
+  EZGO       76  50 SMA falling; below the 200 SMA; -100% from 52-week high
+  JEM        76  -76% from 52-week high
+  MLTX       67  50 SMA falling; below the 200 SMA; -37% from 52-week high
+  EVMN       62  50 SMA falling; below the 200 SMA; -73% from 52-week high
+  IRD        60  50 SMA falling; -34% from 52-week high
+  RARE       55  50 SMA falling; below the 200 SMA; -54% from 52-week high
+  ATTO       54  50 SMA falling; -37% from 52-week high
+
+FLAGS: EARNINGS = report within the next few days (gap risk) · WIDE STOP = stop farther than
+one normal day's range (size down or skip) · LOW-PRICED = under $5.
+Rules-based rating only — not a trade signal. Verify each chart before acting.
+
