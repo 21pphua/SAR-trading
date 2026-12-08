@@ -1,6 +1,6 @@
 # SAR — current snapshot
 
-- **Snapshot taken:** Mon Dec 7, 11:18 PM PT (market closed, prices are the latest close)
+- **Snapshot taken:** Tue Dec 8, 3:54 PM PT (market closed, prices are the latest close)
 - **Nightly scan used for levels:** Mon Dec 7, 11:18 PM PT
 - **Last intraday check:** none today
 
@@ -14,8 +14,8 @@
 
 | Ticker | Shares | Entry | Now | Day low | R now | P&L | Stop | Exit line | Status |
 |---|---|---|---|---|---|---|---|---|---|
-| NTSK | 121 | 19.81 | **34.96** | 34.04 | +14.71R | +1,833 | 18.78 | 10 SMA 29.98 | STOPPED |
-| NBIS | 7 | 253.38 | **93.71** | 92.79 | -9.75R | -1,118 | 237.00 | 10 SMA 97.11 | STOP HIT today (low 92.79 ≤ 237.00) |
+| NTSK | 121 | 19.81 | **37.21** | 34.40 | +16.89R | +2,105 | 18.78 | 10 SMA 29.98 | STOPPED |
+| NBIS | 7 | 253.38 | **92.54** | 89.44 | -9.82R | -1,126 | 237.00 | 10 SMA 97.11 | STOP HIT today (low 89.44 ≤ 237.00) |
 
 ## Breakouts (from last night's scan, priced now)
 
@@ -25,10 +25,10 @@ None.
 
 | Ticker | Now | Trigger | Away | Day high | Vol pace | Status |
 |---|---|---|---|---|---|---|
-| ONT | **24.99** | 25.24 | 1.0% | 25.30 | 0.62x | Waiting |
-| BH | **405.91** | 410.82 | 1.2% | 415.00 | 1.10x | Waiting |
-| TNGX | **27.73** | 28.15 | 1.5% | 28.10 | 0.66x | Waiting |
-| FWRG | **13.59** | 14.00 | 3.0% | 14.19 | 0.84x | Waiting |
+| BH | **408.88** | 410.82 | 0.5% | 410.78 | 1.81x | Waiting |
+| ONT | **24.25** | 25.24 | 4.1% | 24.98 | 0.69x | Waiting |
+| FWRG | **13.07** | 14.00 | 7.1% | 13.61 | 0.69x | Waiting |
+| TNGX | **26.00** | 28.15 | 8.3% | 27.91 | 0.61x | Waiting |
 
 ---
 Rules-based summary, not a trade signal. Check each chart before acting.
