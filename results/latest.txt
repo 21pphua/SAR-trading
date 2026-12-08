@@ -1,50 +1,44 @@
 
 SAR BREAKOUT SCAN
 ==============================================================================
-Scanned 6203 · with data 6202 · passed filters 1092  (2026-12-05T03:04:35+00:00)
+Scanned 6202 · with data 6200 · passed filters 1059  (2026-12-08T07:18:52+00:00)
 MARKET:  SPY 10<20 ✗ · QQQ 10<20 ✗  ->  UNFAVORABLE — expect a lower win rate
 
 YOUR POSITIONS (2)
 ------------------------------------------------------------------------------
-  NTSK   STOPPED      121 sh  last    36.91  +16.6R  +$2,069
+  NTSK   STOPPED      121 sh  last    34.96  +14.7R  +$1,833
            Stop 18.78 was hit on 2026-10-16. Close the position if your broker hasn't already.
-  NBIS   STOPPED        7 sh  last   101.65   -9.3R  -$1,062
+  NBIS   STOPPED        7 sh  last    93.71   -9.7R  -$1,118
            Stop 237.00 was hit on 2026-10-07. Close the position if your broker hasn't already.
 
 BREAKOUTS (0)
 ------------------------------------------------------------------------------
   none today
 
-COILING — setup formed, not yet broken out (7)
+COILING — setup formed, not yet broken out (4)
 ------------------------------------------------------------------------------
   TICKER   PREP    ALERT >    GAP  RUN-UP   ADR   10 SMA  FLAGS
-  TANH     36/50      49.99  -2.4%    182% 27.4%    42.19
-  KOD      46/50     121.65  -2.2%    219%  6.5%   113.77
-  TENB     43/50      56.79  -1.2%     72%  7.1%    48.53
-  RPD      39/50      19.11  -2.6%     74%  7.5%    16.71
-  ALEC     42/50       3.38  -2.5%     26%  9.5%     2.81  LOW-PRICED
-  NAVN     43/50      30.53  -2.6%     40%  5.5%    27.98  EARNINGS 3d
-  BH       49/50     388.77   5.0%     32%  5.5%   373.47  BROKE ON LOW VOLUME ·  WIDE STOP 1.2xADR
+  ONT      39/50      25.24  -1.0%     72%  5.9%    23.55
+  TNGX     45/50      28.15  -1.5%     28%  7.2%    25.97
+  BH       45/50     410.82  -1.2%     32%  5.3%   378.36
+  FWRG     39/50      14.00  -2.9%     35%  5.2%    13.05
 
 WIDE STOP — watch only (2): broke out, but the stop is farther than a normal day
 ------------------------------------------------------------------------------
-  ATRC       81  entry 66.02  stop 55.35  (3.2x ADR)
-  S          81  entry 31.89  stop 28.65  (1.7x ADR)
+  CRTO       75  entry 22.36  stop 19.76  (1.6x ADR)
+  XTND       89  entry 2.45  stop 1.83  (1.4x ADR)
 
-SKIPPED — COUNTER-TREND (12): scored well, but not in a long-term uptrend
+SKIPPED — COUNTER-TREND (9): scored well, but not in a long-term uptrend
 ------------------------------------------------------------------------------
-  SXTC       81  below the 50 SMA; 50 SMA falling; below the 200 SMA; -100% from 52-week high
-  EHGO       78  50 SMA falling; below the 200 SMA; -90% from 52-week high
-  TYRA       77  50 SMA falling; below the 200 SMA; -34% from 52-week high
-  NNBR       61  50 SMA falling; -27% from 52-week high
-  CLYM       57  50 SMA falling; -33% from 52-week high
-  IRD        51  50 SMA falling; -33% from 52-week high
-  NUAI       51  50 SMA falling; -42% from 52-week high
-  ITG        50  50 SMA falling; -65% from 52-week high
-  ELVN       49  50 SMA falling
-  IMNM       44  50 SMA falling; below the 200 SMA; -34% from 52-week high
-  MDA        44  50 SMA falling; -36% from 52-week high
-  APMD       41  50 SMA falling; -42% from 52-week high
+  JLHL       87  50 SMA falling; below the 200 SMA; -84% from 52-week high
+  VEEA       81  -56% from 52-week high
+  RBLX       78  -35% from 52-week high
+  ANVS       77  50 SMA falling; -60% from 52-week high
+  CHGA       76  below the 50 SMA; 50 SMA falling; below the 200 SMA; -97% from 52-week high
+  LQDA       62  50 SMA falling; -33% from 52-week high
+  MMED       50  50 SMA falling
+  TREE       50  -43% from 52-week high
+  CAVA       43  below the 200 SMA; -38% from 52-week high
 
 FLAGS: EARNINGS = report within the next few days (gap risk) · WIDE STOP = stop farther than
 one normal day's range (size down or skip) · LOW-PRICED = under $5.
