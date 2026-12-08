@@ -1,6 +1,6 @@
 # SAR — current snapshot
 
-- **Snapshot taken:** Fri Dec 4, 7:04 PM PT (market closed, prices are the latest close)
+- **Snapshot taken:** Mon Dec 7, 6:46 PM PT (market closed, prices are the latest close)
 - **Nightly scan used for levels:** Fri Dec 4, 7:04 PM PT
 - **Last intraday check:** none today
 
@@ -14,8 +14,8 @@
 
 | Ticker | Shares | Entry | Now | Day low | R now | P&L | Stop | Exit line | Status |
 |---|---|---|---|---|---|---|---|---|---|
-| NTSK | 121 | 19.81 | **36.91** | 35.31 | +16.60R | +2,069 | 18.78 | 10 SMA 28.88 | STOPPED |
-| NBIS | 7 | 253.38 | **101.65** | 99.50 | -9.26R | -1,062 | 237.00 | 10 SMA 95.87 | STOP HIT today (low 99.50 ≤ 237.00) |
+| NTSK | 121 | 19.81 | **34.96** | 34.04 | +14.71R | +1,833 | 18.78 | 10 SMA 28.88 | STOPPED |
+| NBIS | 7 | 253.38 | **93.71** | 92.79 | -9.75R | -1,118 | 237.00 | 10 SMA 95.87 | STOP HIT today (low 92.79 ≤ 237.00) |
 
 ## Breakouts (from last night's scan, priced now)
 
@@ -25,13 +25,13 @@ None.
 
 | Ticker | Now | Trigger | Away | Day high | Vol pace | Status |
 |---|---|---|---|---|---|---|
-| TENB | **56.11** | 56.79 | 1.2% | 57.45 | 0.77x | Waiting |
-| KOD | **119.03** | 121.65 | 2.2% | 123.00 | 0.84x | Waiting |
-| TANH | **48.80** | 49.99 | 2.4% | 48.80 | 0.07x | Waiting |
-| ALEC | **3.29** | 3.38 | 2.6% | 3.52 | 1.57x | Waiting |
-| RPD | **18.61** | 19.11 | 2.7% | 18.90 | 0.67x | Waiting |
-| NAVN | **29.73** | 30.53 | 2.7% | 30.46 | 0.83x | Waiting |
-| BH | **408.34** | 388.77 | -4.8% | 410.82 | 0.97x | Above trigger now (wait for the next live check to confirm) |
+| ALEC | **3.29** | 3.38 | 2.6% | 3.44 | 0.97x | Waiting |
+| BH | **405.91** | 388.77 | -4.2% | 415.00 | 1.10x | Above trigger now (wait for the next live check to confirm) |
+| NAVN | **29.21** | 30.53 | 4.5% | 30.13 | 1.04x | Waiting |
+| KOD | **116.36** | 121.65 | 4.5% | 118.95 | 0.87x | Waiting |
+| TENB | **54.20** | 56.79 | 4.8% | 57.42 | 0.97x | Waiting |
+| RPD | **17.48** | 19.11 | 9.3% | 19.00 | 1.00x | Waiting |
+| TANH | **31.20** | 49.99 | 60.2% | 53.32 | 3.17x | Waiting |
 
 ---
 Rules-based summary, not a trade signal. Check each chart before acting.
