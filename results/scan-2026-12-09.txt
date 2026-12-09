@@ -1,0 +1,48 @@
+
+SAR BREAKOUT SCAN
+==============================================================================
+Scanned 6201 · with data 6200 · passed filters 1037  (2026-12-09T06:07:13+00:00)
+MARKET:  SPY 10<20 ✗ · QQQ 10<20 ✗  ->  UNFAVORABLE — expect a lower win rate
+
+YOUR POSITIONS (2)
+------------------------------------------------------------------------------
+  NTSK   STOPPED      121 sh  last    37.21  +16.9R  +$2,105
+           Stop 18.78 was hit on 2026-10-16. Close the position if your broker hasn't already.
+  NBIS   STOPPED        7 sh  last    92.54   -9.8R  -$1,126
+           Stop 237.00 was hit on 2026-10-07. Close the position if your broker hasn't already.
+
+BREAKOUTS (1)
+------------------------------------------------------------------------------
+  TICKER  SCORE  VERDICT    ENTRY     STOP    R%       5R       MM  VOLx  RS  FLAGS
+  CVNA       78  Take      77.50    74.49  3.9%    92.55    99.19  1.39  80
+
+COILING — setup formed, not yet broken out (6)
+------------------------------------------------------------------------------
+  TICKER   PREP    ALERT >    GAP  RUN-UP   ADR   10 SMA  FLAGS
+  AZTA     42/50      51.46  -2.8%     33%  5.7%    48.79
+  RSKD     35/50      11.13  -1.5%     49%  5.5%    10.46  WIDE STOP 1.1xADR
+  HNGE     39/50     126.40  -3.0%     33%  5.1%   114.21
+  ADPT     37/50      32.21  -1.4%     26%  5.3%    30.41
+  MYGN     39/50       5.93  -2.0%     76%  5.0%     5.66
+  XTND     39/50       2.52  -0.4%     26% 18.4%     1.79  LOW-PRICED
+
+WIDE STOP — watch only (3): broke out, but the stop is farther than a normal day
+------------------------------------------------------------------------------
+  RPD        82  entry 19.35  stop 17.56  (1.1x ADR)
+  PRCH       78  entry 22.81  stop 21.47  (1.2x ADR)
+  EXTR       78  entry 30.59  stop 27.86  (1.8x ADR)
+
+SKIPPED — COUNTER-TREND (7): scored well, but not in a long-term uptrend
+------------------------------------------------------------------------------
+  RBLX       82  -32% from 52-week high
+  FSLY       79  below the 50 SMA; 50 SMA falling; below the 200 SMA; -41% from 52-week high
+  APP        74  -41% from 52-week high
+  LQDA       55  50 SMA falling; -32% from 52-week high
+  TREE       54  -41% from 52-week high
+  CAVA       49  below the 200 SMA; -38% from 52-week high
+  NABL       45  -26% from 52-week high
+
+FLAGS: EARNINGS = report within the next few days (gap risk) · WIDE STOP = stop farther than
+one normal day's range (size down or skip) · LOW-PRICED = under $5.
+Rules-based rating only — not a trade signal. Verify each chart before acting.
+
