@@ -1,0 +1,40 @@
+
+SAR BREAKOUT SCAN
+==============================================================================
+Scanned 6199 · with data 6198 · passed filters 1017  (2026-12-11T11:09:38+00:00)
+MARKET:  SPY 10>20 ✓ · QQQ 10>20 ✓  ->  FAVORABLE
+
+YOUR POSITIONS (2)
+------------------------------------------------------------------------------
+  NTSK   STOPPED      121 sh  last    34.44  +14.2R  +$1,770
+           Stop 18.78 was hit on 2026-10-16. Close the position if your broker hasn't already.
+  NBIS   STOPPED        7 sh  last    90.23  -10.0R  -$1,142
+           Stop 237.00 was hit on 2026-10-07. Close the position if your broker hasn't already.
+
+BREAKOUTS (1)
+------------------------------------------------------------------------------
+  TICKER  SCORE  VERDICT    ENTRY     STOP    R%       5R       MM  VOLx  RS  FLAGS
+  AMC        83  Take       3.78     3.53  6.6%     5.03     4.87  1.65  99  LOW-PRICED
+
+COILING — setup formed, not yet broken out (2)
+------------------------------------------------------------------------------
+  TICKER   PREP    ALERT >    GAP  RUN-UP   ADR   10 SMA  FLAGS
+  PRCH     42/50      23.95  -2.0%     39%  5.1%    22.35
+  ELOG     36/50       2.61  -1.1%    208% 13.6%     2.46  LOW-PRICED
+
+SKIPPED — COUNTER-TREND (9): scored well, but not in a long-term uptrend
+------------------------------------------------------------------------------
+  VKTX       92  50 SMA falling
+  CNEY       89  50 SMA falling
+  FEIM       79  50 SMA falling
+  AVEX       71  50 SMA falling; -59% from 52-week high
+  DYN        62  50 SMA falling; below the 200 SMA; -31% from 52-week high
+  APP        49  -41% from 52-week high
+  RBLX       49  -28% from 52-week high
+  LQDA       48  50 SMA falling; -32% from 52-week high
+  IRD        43  50 SMA falling; -30% from 52-week high
+
+FLAGS: EARNINGS = report within the next few days (gap risk) · WIDE STOP = stop farther than
+one normal day's range (size down or skip) · LOW-PRICED = under $5.
+Rules-based rating only — not a trade signal. Verify each chart before acting.
+
