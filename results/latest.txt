@@ -1,38 +1,46 @@
 
 SAR BREAKOUT SCAN
 ==============================================================================
-Scanned 6199 · with data 6198 · passed filters 1017  (2026-12-11T11:09:38+00:00)
+Scanned 6199 · with data 6199 · passed filters 1029  (2026-12-12T11:28:50+00:00)
 MARKET:  SPY 10>20 ✓ · QQQ 10>20 ✓  ->  FAVORABLE
 
 YOUR POSITIONS (2)
 ------------------------------------------------------------------------------
-  NTSK   STOPPED      121 sh  last    34.44  +14.2R  +$1,770
+  NTSK   STOPPED      121 sh  last    33.51  +13.3R  +$1,658
            Stop 18.78 was hit on 2026-10-16. Close the position if your broker hasn't already.
-  NBIS   STOPPED        7 sh  last    90.23  -10.0R  -$1,142
+  NBIS   STOPPED        7 sh  last    84.29  -10.3R  -$1,184
            Stop 237.00 was hit on 2026-10-07. Close the position if your broker hasn't already.
 
-BREAKOUTS (1)
+BREAKOUTS (0)
 ------------------------------------------------------------------------------
-  TICKER  SCORE  VERDICT    ENTRY     STOP    R%       5R       MM  VOLx  RS  FLAGS
-  AMC        83  Take       3.78     3.53  6.6%     5.03     4.87  1.65  99  LOW-PRICED
+  none today
 
-COILING — setup formed, not yet broken out (2)
+COILING — setup formed, not yet broken out (4)
 ------------------------------------------------------------------------------
   TICKER   PREP    ALERT >    GAP  RUN-UP   ADR   10 SMA  FLAGS
-  PRCH     42/50      23.95  -2.0%     39%  5.1%    22.35
-  ELOG     36/50       2.61  -1.1%    208% 13.6%     2.46  LOW-PRICED
+  TOP      36/50      18.00  -2.4%     46%  8.5%    17.33
+  ELOG     36/50       2.63  -1.1%    208% 12.6%     2.49  LOW-PRICED
+  GCT      41/50      73.11  -2.6%     29%  5.8%    70.11
+  RBLX     37/50      71.84  -0.4%     32%  6.0%    63.37
 
-SKIPPED — COUNTER-TREND (9): scored well, but not in a long-term uptrend
+WIDE STOP — watch only (1): broke out, but the stop is farther than a normal day
 ------------------------------------------------------------------------------
-  VKTX       92  50 SMA falling
-  CNEY       89  50 SMA falling
-  FEIM       79  50 SMA falling
-  AVEX       71  50 SMA falling; -59% from 52-week high
-  DYN        62  50 SMA falling; below the 200 SMA; -31% from 52-week high
-  APP        49  -41% from 52-week high
-  RBLX       49  -28% from 52-week high
-  LQDA       48  50 SMA falling; -32% from 52-week high
-  IRD        43  50 SMA falling; -30% from 52-week high
+  SHOP       91  entry 161.28  stop 146.55  (1.6x ADR)
+
+SKIPPED — COUNTER-TREND (13): scored well, but not in a long-term uptrend
+------------------------------------------------------------------------------
+  BBNX       83  50 SMA falling; -36% from 52-week high
+  FISN       81  50 SMA falling; -73% from 52-week high
+  AGLT       78  50 SMA falling; below the 200 SMA; -47% from 52-week high
+  SFIX       77  50 SMA falling; -40% from 52-week high
+  XMAX       73  below the 50 SMA; 50 SMA falling; below the 200 SMA; -29% from 52-week high
+  DYN        64  50 SMA falling; below the 200 SMA; -31% from 52-week high
+  IRD        64  50 SMA falling; -28% from 52-week high
+  LINC       63  50 SMA falling; below the 200 SMA; -57% from 52-week high
+  APPS       59  below the 50 SMA; 50 SMA falling; below the 200 SMA; -51% from 52-week high
+  GPGI       52  -39% from 52-week high
+  MMED       49  50 SMA falling
+  EVC        45  -29% from 52-week high
 
 FLAGS: EARNINGS = report within the next few days (gap risk) · WIDE STOP = stop farther than
 one normal day's range (size down or skip) · LOW-PRICED = under $5.
