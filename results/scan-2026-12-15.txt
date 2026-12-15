@@ -1,0 +1,47 @@
+
+SAR BREAKOUT SCAN
+==============================================================================
+Scanned 6196 · with data 6191 · passed filters 1044  (2026-12-15T15:46:32+00:00)
+MARKET:  SPY 10<20 ✗ · QQQ 10>20 ✓  ->  UNFAVORABLE — expect a lower win rate
+
+YOUR POSITIONS (2)
+------------------------------------------------------------------------------
+  NTSK   STOPPED      121 sh  last    32.81  +12.6R  +$1,573
+           Stop 18.78 was hit on 2026-10-16. Close the position if your broker hasn't already.
+  NBIS   STOPPED        7 sh  last    84.40  -10.3R  -$1,183
+           Stop 237.00 was hit on 2026-10-07. Close the position if your broker hasn't already.
+
+BREAKOUTS (1)
+------------------------------------------------------------------------------
+  TICKER  SCORE  VERDICT    ENTRY     STOP    R%       5R       MM  VOLx  RS  FLAGS
+  ELOG       76  Take       2.67     2.61  2.2%     2.97     3.82  3.02  99  LOW-PRICED
+
+COILING — setup formed, not yet broken out (3)
+------------------------------------------------------------------------------
+  TICKER   PREP    ALERT >    GAP  RUN-UP   ADR   10 SMA  FLAGS
+  VRDN     37/50      40.00  -0.6%     72%  5.2%    38.67
+  AERO     35/50      18.00  -0.9%     28%  5.0%    16.83
+  NFEGP    48/50     375.00   1.3%     33%  8.1%   351.00  BROKE ON LOW VOLUME ·  WIDE STOP 1.5xADR
+
+WIDE STOP — watch only (1): broke out, but the stop is farther than a normal day
+------------------------------------------------------------------------------
+  DMRA       80  entry 31.98  stop 26.44  (2.2x ADR)
+
+SKIPPED — COUNTER-TREND (11): scored well, but not in a long-term uptrend
+------------------------------------------------------------------------------
+  SKYD       85  50 SMA falling; below the 200 SMA; -44% from 52-week high
+  TSAT       84  50 SMA falling
+  IRD        81  50 SMA falling
+  BBNX       80  50 SMA falling; -33% from 52-week high
+  LINC       79  50 SMA falling; below the 200 SMA; -54% from 52-week high
+  BRVE       78  50 SMA falling
+  AGLT       77  50 SMA falling; below the 200 SMA; -45% from 52-week high
+  LQDA       70  50 SMA falling; -30% from 52-week high
+  PEPG       60  -35% from 52-week high
+  FRVO       52  50 SMA falling; -70% from 52-week high
+  MOD        45  50 SMA falling
+
+FLAGS: EARNINGS = report within the next few days (gap risk) · WIDE STOP = stop farther than
+one normal day's range (size down or skip) · LOW-PRICED = under $5.
+Rules-based rating only — not a trade signal. Verify each chart before acting.
+
