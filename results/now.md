@@ -1,7 +1,7 @@
 # SAR — current snapshot
 
-- **Snapshot taken:** Tue Dec 15, 10:19 PM PT (market closed, prices are the latest close)
-- **Nightly scan used for levels:** Tue Dec 15, 7:46 AM PT
+- **Snapshot taken:** Wed Dec 16, 1:41 AM PT (market closed, prices are the latest close)
+- **Nightly scan used for levels:** Wed Dec 16, 1:41 AM PT
 - **Last intraday check:** none today
 
 ## Market

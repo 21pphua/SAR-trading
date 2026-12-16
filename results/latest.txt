@@ -1,7 +1,7 @@
 
 SAR BREAKOUT SCAN
 ==============================================================================
-Scanned 6196 · with data 6191 · passed filters 1044  (2026-12-15T15:46:32+00:00)
+Scanned 6196 · with data 6195 · passed filters 1044  (2026-12-16T09:41:14+00:00)
 MARKET:  SPY 10<20 ✗ · QQQ 10>20 ✓  ->  UNFAVORABLE — expect a lower win rate
 
 YOUR POSITIONS (2)
@@ -34,8 +34,8 @@ SKIPPED — COUNTER-TREND (11): scored well, but not in a long-term uptrend
   IRD        81  50 SMA falling
   BBNX       80  50 SMA falling; -33% from 52-week high
   LINC       79  50 SMA falling; below the 200 SMA; -54% from 52-week high
+  AGLT       78  50 SMA falling; below the 200 SMA; -45% from 52-week high
   BRVE       78  50 SMA falling
-  AGLT       77  50 SMA falling; below the 200 SMA; -45% from 52-week high
   LQDA       70  50 SMA falling; -30% from 52-week high
   PEPG       60  -35% from 52-week high
   FRVO       52  50 SMA falling; -70% from 52-week high
