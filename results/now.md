@@ -1,6 +1,6 @@
 # SAR — current snapshot
 
-- **Snapshot taken:** Tue Dec 15, 7:46 AM PT (MARKET OPEN, prices are live)
+- **Snapshot taken:** Tue Dec 15, 10:19 PM PT (market closed, prices are the latest close)
 - **Nightly scan used for levels:** Tue Dec 15, 7:46 AM PT
 - **Last intraday check:** none today
 
@@ -14,22 +14,22 @@
 
 | Ticker | Shares | Entry | Now | Day low | R now | P&L | Stop | Exit line | Status |
 |---|---|---|---|---|---|---|---|---|---|
-| NTSK | 121 | 19.81 | **33.50** | 32.10 | +13.29R | +1,656 | 18.78 | 10 SMA 33.72 | BELOW 10 SMA — sell if it closes here |
-| NBIS | 7 | 253.38 | **86.05** | 84.10 | -10.22R | -1,171 | 237.00 | 10 SMA 96.77 | STOP HIT today (low 84.10 ≤ 237.00) |
+| NTSK | 121 | 19.81 | **nan** | 32.10 | +nanR | +nan | 18.78 | 10 SMA 33.72 | STOPPED |
+| NBIS | 7 | 253.38 | **nan** | 84.10 | +nanR | +nan | 237.00 | 10 SMA 96.77 | STOP HIT today (low 84.10 ≤ 237.00) |
 
 ## Breakouts (from last night's scan, priced now)
 
 | Ticker | Score | RS | Entry | Stop | Now | vs entry | Today | Verdict now |
 |---|---|---|---|---|---|---|---|---|
-| ELOG | 76 | 99 | 2.67 | 2.61 | **2.62** | -1.9% | -1.9% | FAILED — traded below the stop |
+| ELOG | 76 | 99 | 2.67 | 2.61 | **nan** | +nan% | +nan% | FAILED — traded below the stop |
 
 ## Alerts (trigger = higher of base high and today's opening-range high)
 
 | Ticker | Now | Trigger | Away | Day high | Vol pace | Status |
 |---|---|---|---|---|---|---|
-| VRDN | **39.99** | 40.00 | 0.0% | 41.42 | 0.80x | Waiting |
-| AERO | **18.08** | 18.00 | -0.4% | 18.08 | 1.59x | Above trigger now (wait for the next live check to confirm) |
-| NFEGP | **379.97** | 375.00 | -1.3% | 379.97 | — | Above trigger now (wait for the next live check to confirm) |
+| VRDN | **nan** | 40.00 | nan% | 41.42 | 0.66x | Waiting |
+| AERO | **nan** | 18.00 | nan% | 18.19 | 1.54x | Waiting |
+| NFEGP | **nan** | 375.00 | nan% | 390.00 | 0.15x | Waiting |
 
 ---
 Rules-based summary, not a trade signal. Check each chart before acting.
