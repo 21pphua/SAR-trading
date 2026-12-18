@@ -1,0 +1,58 @@
+
+SAR BREAKOUT SCAN
+==============================================================================
+Scanned 6195 · with data 6195 · passed filters 1034  (2026-12-18T01:02:56+00:00)
+MARKET:  SPY 10<20 ✗ · QQQ 10<20 ✗  ->  UNFAVORABLE — expect a lower win rate
+
+YOUR POSITIONS (2)
+------------------------------------------------------------------------------
+  NTSK   STOPPED      121 sh  last    35.68  +15.4R  +$1,920
+           Stop 18.78 was hit on 2026-10-16. Close the position if your broker hasn't already.
+  NBIS   STOPPED        7 sh  last    93.40   -9.8R  -$1,120
+           Stop 237.00 was hit on 2026-10-07. Close the position if your broker hasn't already.
+
+BREAKOUTS (2)
+------------------------------------------------------------------------------
+  TICKER  SCORE  VERDICT    ENTRY     STOP    R%       5R       MM  VOLx  RS  FLAGS
+  ELOG       80  Take       2.80     2.65  5.4%     3.55     3.92  2.50  99  LOW-PRICED
+  CDNA       77  Take      89.52    87.20  2.6%   101.12   125.38  1.95  99
+
+COILING — setup formed, not yet broken out (11)
+------------------------------------------------------------------------------
+  TICKER   PREP    ALERT >    GAP  RUN-UP   ADR   10 SMA  FLAGS
+  KOD      46/50     135.00  -1.7%    253%  6.3%   119.58  WIDE STOP 1.9xADR
+  ALEC     42/50       3.52   0.6%     45%  9.2%     3.21  BROKE ON LOW VOLUME ·  WIDE STOP 1.5xADR · LOW-PRICED
+  MANE     39/50     149.38  -2.9%     44%  5.1%   133.17
+  SEPN     36/50      52.93  -0.3%     47%  5.8%    49.67
+  ADPT     38/50      32.56  -2.6%     26%  5.2%    30.98
+  FTRE     40/50      22.50  -2.3%     33%  6.1%    20.69
+  SYRE     37/50     108.99  -2.8%     39%  5.3%   102.28
+  CHA      36/50      14.15  -1.9%     31%  6.3%    13.28
+  DUOL     40/50     173.48  -0.7%     32%  5.9%   164.05
+  LBRX     35/50      45.16  -2.3%     33%  6.2%    42.60
+  ARLO     42/50      14.68  -1.0%     29%  5.0%    14.02
+
+WIDE STOP — watch only (2): broke out, but the stop is farther than a normal day
+------------------------------------------------------------------------------
+  EXTR       77  entry 32.58  stop 29.98  (1.4x ADR)
+  IA         80  entry 25.98  stop 18.47  (4.4x ADR)
+
+SKIPPED — COUNTER-TREND (18): scored well, but not in a long-term uptrend
+------------------------------------------------------------------------------
+  BNKK       88  50 SMA falling; below the 200 SMA; -81% from 52-week high
+  AGLT       85  50 SMA falling; -35% from 52-week high
+  CECO       85  50 SMA falling; below the 200 SMA; -37% from 52-week high
+  TXG        83  50 SMA falling; -30% from 52-week high
+  FRVO       82  50 SMA falling; -58% from 52-week high
+  APPS       81  below the 50 SMA; 50 SMA falling; -47% from 52-week high
+  BOT        76  50 SMA falling; -58% from 52-week high
+  AVEX       71  50 SMA falling; -59% from 52-week high
+  ACRS       64  50 SMA falling; below the 200 SMA; -36% from 52-week high
+  CLYM       60  50 SMA falling; -29% from 52-week high
+  CEVA       59  50 SMA falling; below the 200 SMA; -47% from 52-week high
+  DYN        59  below the 200 SMA; -30% from 52-week high
+
+FLAGS: EARNINGS = report within the next few days (gap risk) · WIDE STOP = stop farther than
+one normal day's range (size down or skip) · LOW-PRICED = under $5.
+Rules-based rating only — not a trade signal. Verify each chart before acting.
+
