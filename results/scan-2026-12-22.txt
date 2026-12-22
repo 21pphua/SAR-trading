@@ -1,0 +1,52 @@
+
+SAR BREAKOUT SCAN
+==============================================================================
+Scanned 6187 · with data 6186 · passed filters 966  (2026-12-22T02:57:37+00:00)
+MARKET:  SPY 10<20 ✗ · QQQ 10<20 ✗  ->  UNFAVORABLE — expect a lower win rate
+
+YOUR POSITIONS (2)
+------------------------------------------------------------------------------
+  NTSK   STOPPED      121 sh  last    38.73  +18.4R  +$2,289
+           Stop 18.78 was hit on 2026-10-16. Close the position if your broker hasn't already.
+  NBIS   STOPPED        7 sh  last    99.37   -9.4R  -$1,078
+           Stop 237.00 was hit on 2026-10-07. Close the position if your broker hasn't already.
+
+BREAKOUTS (0)
+------------------------------------------------------------------------------
+  none today
+
+COILING — setup formed, not yet broken out (6)
+------------------------------------------------------------------------------
+  TICKER   PREP    ALERT >    GAP  RUN-UP   ADR   10 SMA  FLAGS
+  ZETA     41/50      39.04  -0.6%     30%  6.0%    35.47
+  ADPT     35/50      33.62  -2.2%     26%  5.0%    31.25
+  SEPN     35/50      54.24  -2.6%     47%  5.7%    50.64
+  PRCT     39/50      30.25  -0.4%     51%  5.8%    28.13
+  DUOL     38/50     182.00  -2.5%     32%  5.7%   167.04
+  ARLO     38/50      15.30  -1.0%     29%  5.1%    14.24
+
+WIDE STOP — watch only (3): broke out, but the stop is farther than a normal day
+------------------------------------------------------------------------------
+  EVC        92  entry 11.25  stop 10.39  (1.4x ADR)
+  TDOC       76  entry 9.04  stop 8.47  (1.2x ADR)
+  LYNX       82  entry 17.49  stop 15.08  (2.0x ADR)
+
+SKIPPED — COUNTER-TREND (20): scored well, but not in a long-term uptrend
+------------------------------------------------------------------------------
+  HAWK       83  -36% from 52-week high
+  AGLT       82  50 SMA falling
+  PAYS       81  50 SMA falling
+  MRAM       80  50 SMA falling; below the 200 SMA; -73% from 52-week high
+  AVEX       77  -54% from 52-week high
+  ANGX       75  50 SMA falling
+  RKLB       63  50 SMA falling; below the 200 SMA; -60% from 52-week high
+  BAND       58  below the 50 SMA; 50 SMA falling; below the 200 SMA; -47% from 52-week high
+  ALGM       56  50 SMA falling; below the 200 SMA; -51% from 52-week high
+  BLZE       56  50 SMA falling; -56% from 52-week high
+  VSH        55  50 SMA falling; below the 200 SMA; -62% from 52-week high
+  ALHC       54  below the 50 SMA; 50 SMA falling; below the 200 SMA; -72% from 52-week high
+
+FLAGS: EARNINGS = report within the next few days (gap risk) · WIDE STOP = stop farther than
+one normal day's range (size down or skip) · LOW-PRICED = under $5.
+Rules-based rating only — not a trade signal. Verify each chart before acting.
+
