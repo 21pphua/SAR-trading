@@ -1,14 +1,14 @@
 {
  "format": "sar-shortlist/1",
- "generated": "2026-12-22T02:57:37+00:00",
+ "generated": "2026-12-23T01:45:57+00:00",
  "live": null,
- "scanned": 6187,
- "passed_filters": 966,
+ "scanned": 6186,
+ "passed_filters": 968,
  "regime": {
   "SPY": false,
   "QQQ": false
  },
- "breadth": 39.3,
+ "breadth": 39.4,
  "size_mult": 0.0,
  "size_note": "Breadth 39% (weak): no new trades",
  "counter_trend": [
@@ -80,7 +80,7 @@
   {
    "ticker": "VITL",
    "score": 51,
-   "why": "50 SMA falling; below the 200 SMA; -71% from 52-week high"
+   "why": "50 SMA falling; below the 200 SMA; -70% from 52-week high"
   },
   {
    "ticker": "LITE",
@@ -235,7 +235,7 @@
     }
    ],
    "earnings_date": "2027-02-23",
-   "days_to_earnings": 63,
+   "days_to_earnings": 62,
    "trend_ok": true,
    "trend_note": "uptrend",
    "sma50": 33.854200019836426,
@@ -283,14 +283,6 @@
    "wide_stop": false,
    "earnings_soon": false,
    "bars": [
-    [
-     "2025-12-22",
-     18.14,
-     18.4,
-     17.95,
-     18.32,
-     4070500
-    ],
     [
      "2025-12-23",
      18.12,
@@ -2415,7 +2407,7 @@
     }
    ],
    "earnings_date": "2027-02-04",
-   "days_to_earnings": 44,
+   "days_to_earnings": 43,
    "trend_ok": true,
    "trend_note": "uptrend",
    "sma50": 28.4375,
@@ -2463,14 +2455,6 @@
    "wide_stop": false,
    "earnings_soon": false,
    "bars": [
-    [
-     "2025-12-22",
-     17.06,
-     17.5,
-     16.86,
-     17.41,
-     1785100
-    ],
     [
      "2025-12-23",
      17.21,
@@ -4472,7 +4456,7 @@
      1470900
     ]
    ],
-   "new": true,
+   "new": false,
    "fired": false
   },
   {
@@ -4601,13 +4585,13 @@
     }
    ],
    "earnings_date": "2027-03-08",
-   "days_to_earnings": 76,
+   "days_to_earnings": 75,
    "trend_ok": true,
    "trend_note": "uptrend",
    "sma50": 44.89470001220703,
    "sma200": 35.58592502593994,
    "pct_from_high": -0.02597755532468149,
-   "rs_rank": 97,
+   "rs_rank": 96,
    "sector": "",
    "group": "",
    "group_rank": null,
@@ -4649,14 +4633,6 @@
    "wide_stop": false,
    "earnings_soon": false,
    "bars": [
-    [
-     "2025-12-22",
-     29.65,
-     29.88,
-     28.61,
-     29.47,
-     189600
-    ],
     [
      "2025-12-23",
      29.0,
@@ -6793,7 +6769,7 @@
     }
    ],
    "earnings_date": "2027-02-25",
-   "days_to_earnings": 65,
+   "days_to_earnings": 64,
    "trend_ok": true,
    "trend_note": "uptrend",
    "sma50": 23.38360004425049,
@@ -6841,14 +6817,6 @@
    "wide_stop": false,
    "earnings_soon": false,
    "bars": [
-    [
-     "2025-12-22",
-     32.06,
-     34.88,
-     32.0,
-     34.26,
-     1540100
-    ],
     [
      "2025-12-23",
      33.98,
@@ -8850,7 +8818,7 @@
      1062300
     ]
    ],
-   "new": true,
+   "new": false,
    "fired": false
   },
   {
@@ -8979,7 +8947,7 @@
     }
    ],
    "earnings_date": "2027-02-25",
-   "days_to_earnings": 65,
+   "days_to_earnings": 64,
    "trend_ok": true,
    "trend_note": "uptrend",
    "sma50": 152.8679992675781,
@@ -9027,14 +8995,6 @@
    "wide_stop": false,
    "earnings_soon": false,
    "bars": [
-    [
-     "2025-12-22",
-     185.68,
-     191.815,
-     183.36,
-     185.37,
-     1459900
-    ],
     [
      "2025-12-23",
      184.24,
@@ -11171,7 +11131,7 @@
     }
    ],
    "earnings_date": "2027-02-25",
-   "days_to_earnings": 65,
+   "days_to_earnings": 64,
    "trend_ok": true,
    "trend_note": "uptrend",
    "sma50": 13.162600040435791,
@@ -11219,14 +11179,6 @@
    "wide_stop": false,
    "earnings_soon": false,
    "bars": [
-    [
-     "2025-12-22",
-     14.23,
-     14.23,
-     13.88,
-     13.94,
-     866300
-    ],
     [
      "2025-12-23",
      13.86,
@@ -13308,7 +13260,7 @@
    "run_low": 5.918584902134975,
    "run_high": 9.977043383537325,
    "runup_pct": 0.6371099879850985,
-   "adr_pct": 0.0533342293772987,
+   "adr_pct": 0.05333422937729872,
    "dollar_vol": 10654664.461188316,
    "sma10": 9.782683277130127,
    "volx": 2.310912338592018,
@@ -13363,11 +13315,11 @@
     }
    ],
    "earnings_date": "2027-03-04",
-   "days_to_earnings": 72,
+   "days_to_earnings": 71,
    "trend_ok": true,
    "trend_note": "uptrend",
    "sma50": 8.265051975250245,
-   "sma200": 7.767899599075317,
+   "sma200": 7.767899603843689,
    "pct_from_high": -0.17177682961167196,
    "rs_rank": 98,
    "sector": "",
@@ -13411,14 +13363,6 @@
    "wide_stop": true,
    "earnings_soon": false,
    "bars": [
-    [
-     "2025-12-22",
-     3.0749,
-     3.1233,
-     2.8912,
-     2.9299,
-     192400
-    ],
     [
      "2025-12-23",
      2.9202,
@@ -14232,7 +14176,7 @@
      7.7086,
      8.092,
      7.3743,
-     8.0724,
+     8.0723,
      4628900
     ],
     [
@@ -15555,7 +15499,7 @@
     }
    ],
    "earnings_date": "2027-02-24",
-   "days_to_earnings": 64,
+   "days_to_earnings": 63,
    "trend_ok": true,
    "trend_note": "uptrend",
    "sma50": 7.710599975585938,
@@ -15603,14 +15547,6 @@
    "wide_stop": true,
    "earnings_soon": false,
    "bars": [
-    [
-     "2025-12-22",
-     7.24,
-     7.58,
-     7.22,
-     7.26,
-     5717600
-    ],
     [
      "2025-12-23",
      7.215,
@@ -17612,7 +17548,7 @@
      6066300
     ]
    ],
-   "new": true,
+   "new": false,
    "fired": false
   },
   {
@@ -17735,7 +17671,7 @@
     }
    ],
    "earnings_date": "2027-03-03",
-   "days_to_earnings": 71,
+   "days_to_earnings": 70,
    "trend_ok": true,
    "trend_note": "uptrend",
    "sma50": 12.84439998626709,
@@ -18473,7 +18409,7 @@
     ]
    ],
    "new": false,
-   "fired": true
+   "fired": false
   },
   {
    "ticker": "HAWK",
@@ -18613,7 +18549,7 @@
    "sma50": 16.16440004348755,
    "sma200": null,
    "pct_from_high": -0.35628322712929883,
-   "rs_rank": 92,
+   "rs_rank": 91,
    "sector": "",
    "group": "",
    "group_rank": null,
@@ -19972,7 +19908,7 @@
      "frac": 1.0,
      "points": 20,
      "max_points": 20,
-     "metric": "1.94x avg vol",
+     "metric": "1.97x avg vol",
      "status": "met"
     },
     {
@@ -19993,9 +19929,9 @@
    "run_high": 12.170000076293945,
    "runup_pct": 0.41227003283682206,
    "adr_pct": 0.1569150305180939,
-   "dollar_vol": 50045773.9191246,
+   "dollar_vol": 50166725.51969528,
    "sma10": 11.228000068664551,
-   "volx": 1.9437343948045562,
+   "volx": 1.9723159226826594,
    "targets": [
     {
      "label": "Resistance 1",
@@ -20073,7 +20009,7 @@
     "Daily range went from 15.6% to 12.6% (tightening). Base is 31 trading days old (2\u20138 weeks: ideal). Pullbacks: 28% \u2192 14% \u2192 15% \u2192 11%.",
     "Volume in the base was 119% of the run-up's (no dry-up).",
     "Closed +18.7% vs the base high 13.62 (broke out).",
-    "Volume 1.9\u00d7 normal (strong; 1.3\u00d7 needed).",
+    "Volume 2.0\u00d7 normal (strong; 1.3\u00d7 needed).",
     "Closed at 96% of the day's range (top quarter: buyers held it)."
    ],
    "refine_pts": 0,
@@ -21837,7 +21773,7 @@
      16.25,
      14.21,
      16.17,
-     9170500
+     9320100
     ]
    ],
    "new": true,
@@ -22011,14 +21947,6 @@
    "wide_stop": true,
    "earnings_soon": false,
    "bars": [
-    [
-     "2025-12-22",
-     5.33,
-     5.41,
-     5.31,
-     5.36,
-     363300
-    ],
     [
      "2025-12-23",
      5.35,
@@ -24204,14 +24132,6 @@
    "earnings_soon": false,
    "bars": [
     [
-     "2025-12-22",
-     9.1,
-     9.475,
-     8.97,
-     9.2,
-     159000
-    ],
-    [
      "2025-12-23",
      9.13,
      9.551,
@@ -26237,14 +26157,6 @@
    "pnl": 2289.319944610596,
    "bars": [
     [
-     "2025-12-22",
-     19.49,
-     20.03,
-     19.2,
-     19.71,
-     1356600
-    ],
-    [
      "2025-12-23",
      19.54,
      19.54,
@@ -28266,14 +28178,6 @@
    "pnl": -1078.0699807739256,
    "bars": [
     [
-     "2025-12-22",
-     92.97,
-     95.9,
-     91.1,
-     93.23,
-     11303100
-    ],
-    [
      "2025-12-23",
      90.31,
      92.97,
@@ -30271,36 +30175,25 @@
      106.65,
      98.33,
      99.37,
-     18741500
+     18856000
     ]
    ]
   }
  ],
  "previous": {
-  "generated": "2026-12-19T00:55:36+00:00",
+  "generated": "2026-12-22T02:57:37+00:00",
   "breakouts": [
-   "NTSK",
-   "PUBM",
-   "CLMB",
-   "ZETA",
-   "PI",
-   "DUOL",
-   "ARLO",
-   "BB",
-   "LIFE",
    "EVC",
-   "ATEN",
-   "REAL"
+   "TDOC",
+   "LYNX"
   ],
   "coiling": [
-   "TENB",
-   "PRCH",
-   "ALEC",
+   "ZETA",
+   "ADPT",
    "SEPN",
-   "FTRE",
-   "MYGN",
-   "CHA",
-   "LYNX"
+   "PRCT",
+   "DUOL",
+   "ARLO"
   ]
  }
 }

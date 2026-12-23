@@ -1,7 +1,7 @@
 # SAR — current snapshot
 
-- **Snapshot taken:** Tue Dec 22, 4:09 PM PT (market closed, prices are the latest close)
-- **Nightly scan used for levels:** Mon Dec 21, 6:57 PM PT
+- **Snapshot taken:** Tue Dec 22, 5:45 PM PT (market closed, prices are the latest close)
+- **Nightly scan used for levels:** Tue Dec 22, 5:45 PM PT
 - **Last intraday check:** 11:48 AM PT
 
 ## Market
@@ -14,8 +14,8 @@
 
 | Ticker | Shares | Entry | Now | Day low | R now | P&L | Stop | Exit line | Status |
 |---|---|---|---|---|---|---|---|---|---|
-| NTSK | 121 | 19.81 | **38.89** | 38.02 | +18.52R | +2,309 | 18.78 | 10 SMA 35.61 | STOPPED |
-| NBIS | 7 | 253.38 | **93.03** | 91.68 | -9.79R | -1,122 | 237.00 | 10 SMA 93.84 | STOP HIT today (low 91.68 ≤ 237.00) |
+| NTSK | 121 | 19.81 | **nan** | 38.02 | +nanR | +nan | 18.78 | 10 SMA 35.61 | STOPPED |
+| NBIS | 7 | 253.38 | **nan** | 91.68 | +nanR | +nan | 237.00 | 10 SMA 93.84 | STOP HIT today (low 91.68 ≤ 237.00) |
 
 ## Breakouts (from last night's scan, priced now)
 
@@ -25,12 +25,12 @@ None.
 
 | Ticker | Now | Trigger | Away | Day high | Vol pace | Status |
 |---|---|---|---|---|---|---|
-| SEPN | **53.64** | 54.24 | 1.1% | 54.30 | 0.62x | WAITING |
-| PRCT | **29.94** | 30.59 | 2.2% | 30.59 | 0.60x | WAITING |
-| ZETA | **38.05** | 39.04 | 2.6% | 38.76 | 0.70x | WAITING |
-| ARLO | **14.91** | 15.30 | 2.6% | 15.18 | 0.43x | WAITING |
-| DUOL | **172.66** | 182.00 | 5.4% | 178.31 | 0.41x | WAITING |
-| ADPT | **31.84** | 33.62 | 5.6% | 32.70 | 0.91x | WAITING |
+| ZETA | **nan** | 39.04 | nan% | 38.76 | 0.70x | WAITING |
+| ADPT | **nan** | 33.62 | nan% | 32.70 | 0.91x | WAITING |
+| SEPN | **nan** | 54.24 | nan% | 54.30 | 0.62x | WAITING |
+| PRCT | **nan** | 30.59 | nan% | 30.59 | 0.60x | WAITING |
+| DUOL | **nan** | 182.00 | nan% | 178.31 | 0.41x | WAITING |
+| ARLO | **nan** | 15.30 | nan% | 15.18 | 0.43x | WAITING |
 
 ---
 Rules-based summary, not a trade signal. Check each chart before acting.

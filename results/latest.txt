@@ -1,7 +1,7 @@
 
 SAR BREAKOUT SCAN
 ==============================================================================
-Scanned 6187 · with data 6186 · passed filters 966  (2026-12-22T02:57:37+00:00)
+Scanned 6186 · with data 6186 · passed filters 968  (2026-12-23T01:45:57+00:00)
 MARKET:  SPY 10<20 ✗ · QQQ 10<20 ✗  ->  UNFAVORABLE — expect a lower win rate
 
 YOUR POSITIONS (2)
