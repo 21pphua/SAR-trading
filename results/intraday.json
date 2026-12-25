@@ -1,112 +1,30 @@
 {
  "format": "sar-intraday/1",
- "generated": "2026-12-24T19:23:03+00:00",
- "session": "2026-12-24",
- "as_of_et": "14:23",
- "as_of_pt": "11:23 AM",
- "scan_generated": "2026-12-24T01:50:28+00:00",
+ "generated": "2026-12-25T19:11:20+00:00",
+ "session": "2026-12-25",
+ "as_of_et": "14:11",
+ "as_of_pt": "11:11 AM",
+ "scan_generated": "2026-12-25T01:43:40+00:00",
  "rows": [
   {
    "ticker": "SEPN",
-   "base_high": 54.23899841308594,
-   "status": "ABOVE BASE",
-   "price": 55.0,
-   "orh": 55.1584,
-   "trigger": 55.1584,
-   "low": 53.395,
-   "pace": 0.3,
-   "pct_to_trigger": 0.0029,
-   "first_triggered": null,
-   "gap": 0.0048,
-   "gapped": false,
-   "pulled_back": true,
-   "confirm": null,
-   "confirm_at": null
+   "base_high": 54.310001373291016,
+   "status": "NO DATA"
+  },
+  {
+   "ticker": "CRTO",
+   "base_high": 26.729999542236328,
+   "status": "NO DATA"
   },
   {
    "ticker": "FTRE",
    "base_high": 23.209999084472656,
-   "status": "WAITING",
-   "price": 23.045,
-   "orh": 23.04,
-   "trigger": 23.21,
-   "low": 22.59,
-   "pace": 0.17,
-   "pct_to_trigger": 0.0072,
-   "first_triggered": null,
-   "gap": -0.0202,
-   "gapped": false,
-   "pulled_back": true,
-   "confirm": null,
-   "confirm_at": null
+   "status": "NO DATA"
   },
   {
-   "ticker": "PRCT",
-   "base_high": 30.364999771118164,
-   "status": "ABOVE BASE",
-   "price": 31.0,
-   "orh": 31.6845,
-   "trigger": 31.6845,
-   "low": 30.77,
-   "pace": 0.38,
-   "pct_to_trigger": 0.0221,
-   "first_triggered": null,
-   "gap": 0.0229,
-   "gapped": false,
-   "pulled_back": false,
-   "confirm": null,
-   "confirm_at": null
-  },
-  {
-   "ticker": "REAL",
-   "base_high": 14.109999656677246,
-   "status": "WAITING",
-   "price": 12.9,
-   "orh": 13.73,
-   "trigger": 14.11,
-   "low": 12.85,
-   "pace": 0.36,
-   "pct_to_trigger": 0.0938,
-   "first_triggered": null,
-   "gap": -0.0333,
-   "gapped": false,
-   "pulled_back": true,
-   "confirm": null,
-   "confirm_at": null
-  },
-  {
-   "ticker": "MYGN",
-   "base_high": 6.300000190734863,
-   "status": "WAITING",
-   "price": 5.79,
-   "orh": 5.92,
-   "trigger": 6.3,
-   "low": 5.735,
-   "pace": 0.44,
-   "pct_to_trigger": 0.0881,
-   "first_triggered": null,
-   "gap": -0.0603,
-   "gapped": false,
-   "pulled_back": true,
-   "confirm": null,
-   "confirm_at": null
-  },
-  {
-   "ticker": "RHLD",
-   "base_high": 180.5,
-   "status": "ABOVE BASE",
-   "price": 182.23,
-   "orh": 183.25,
-   "trigger": 183.25,
-   "low": 181.15,
-   "pace": 0.63,
-   "pct_to_trigger": 0.0056,
-   "first_triggered": null,
-   "gap": 0.0146,
-   "gapped": false,
-   "pulled_back": true,
-   "confirm": null,
-   "confirm_at": null
+   "ticker": "CHA",
+   "base_high": 14.319999694824219,
+   "status": "NO DATA"
   }
  ],
  "positions": [
@@ -631,15 +549,15 @@
      39.66,
      38.21,
      39.02,
-     6805100
+     6821000
     ],
     [
      "2026-12-24",
-     39.0,
+     39.2,
      40.56,
-     38.75,
+     38.74,
      40.01,
-     4732584
+     5126300
     ]
    ],
    "live": true
@@ -1165,15 +1083,15 @@
      95.58,
      90.715,
      95.31,
-     11516600
+     11653400
     ],
     [
      "2026-12-24",
-     95.04,
+     94.85,
      97.6,
-     94.5201,
+     94.52,
      95.17,
-     7043164
+     7140500
     ]
    ],
    "live": true
