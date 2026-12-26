@@ -1,42 +1,38 @@
 
 SAR BREAKOUT SCAN
 ==============================================================================
-Scanned 6181 · with data 6181 · passed filters 894  (2026-12-25T01:43:40+00:00)
-MARKET:  SPY 10<20 ✗ · QQQ 10<20 ✗  ->  UNFAVORABLE — expect a lower win rate
+Scanned 6181 · with data 6180 · passed filters 815  (2026-12-26T01:39:09+00:00)
+MARKET:  SPY 10<20 ✗ · QQQ 10>20 ✓  ->  UNFAVORABLE — expect a lower win rate
 
 YOUR POSITIONS (2)
 ------------------------------------------------------------------------------
-  NTSK   STOPPED      121 sh  last    39.02  +18.7R  +$2,324
+  NTSK   STOPPED      121 sh  last    40.01  +19.6R  +$2,444
            Stop 18.78 was hit on 2026-10-16. Close the position if your broker hasn't already.
-  NBIS   STOPPED        7 sh  last    95.31   -9.7R  -$1,106
+  NBIS   STOPPED        7 sh  last    95.17   -9.7R  -$1,107
            Stop 237.00 was hit on 2026-10-07. Close the position if your broker hasn't already.
 
 BREAKOUTS (0)
 ------------------------------------------------------------------------------
   none today
 
-COILING — setup formed, not yet broken out (4)
+COILING — setup formed, not yet broken out (5)
 ------------------------------------------------------------------------------
   TICKER   PREP    ALERT >    GAP  RUN-UP   ADR   10 SMA  FLAGS
-  SEPN     39/50      54.31  -0.3%     47%  5.3%    51.76
-  CRTO     35/50      26.73  -0.5%     38%  5.3%    25.72
-  FTRE     42/50      23.21  -2.7%     33%  5.3%    21.28
-  CHA      36/50      14.32  -1.6%     31%  5.8%    13.71
+  SEPN     40/50      55.00   0.0%     47%  5.2%    52.44
+  PRCT     38/50      31.18  -0.6%     51%  5.5%    29.52
+  CRTO     36/50      26.73  -0.4%     38%  5.1%    26.10
+  FTRE     42/50      23.21  -0.9%     33%  5.1%    21.61
+  CHA      36/50      14.40  -2.7%     31%  5.5%    13.82
 
-SKIPPED — COUNTER-TREND (12): scored well, but not in a long-term uptrend
+SKIPPED — COUNTER-TREND (7): scored well, but not in a long-term uptrend
 ------------------------------------------------------------------------------
-  CLRO       81  50 SMA falling; -67% from 52-week high
-  ELMT       78  50 SMA falling
-  HTCR       77  50 SMA falling; -65% from 52-week high
-  PRIM       62  50 SMA falling; below the 200 SMA; -63% from 52-week high
-  VSH        61  50 SMA falling; below the 200 SMA; -62% from 52-week high
-  CSQR       60  50 SMA falling; -27% from 52-week high
-  LGN        60  50 SMA falling; below the 200 SMA; -62% from 52-week high
-  LINC       51  below the 200 SMA; -52% from 52-week high
+  AGLT       79  50 SMA falling
+  RUN        51  50 SMA falling; below the 200 SMA; -63% from 52-week high
+  EDHL       49  -48% from 52-week high
   VCX        48  below the 50 SMA; 50 SMA falling; -97% from 52-week high
-  SPRY       44  50 SMA falling; below the 200 SMA; -68% from 52-week high
-  DQ         43  below the 50 SMA; 50 SMA falling; below the 200 SMA; -69% from 52-week high
-  BRBR       39  -42% from 52-week high
+  CRWV       45  50 SMA falling; below the 200 SMA; -59% from 52-week high
+  USDE       44  below the 50 SMA; 50 SMA falling; -70% from 52-week high
+  LINC       40  below the 200 SMA; -52% from 52-week high
 
 FLAGS: EARNINGS = report within the next few days (gap risk) · WIDE STOP = stop farther than
 one normal day's range (size down or skip) · LOW-PRICED = under $5.
