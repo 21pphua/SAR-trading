@@ -1,30 +1,61 @@
 {
  "format": "sar-intraday/1",
- "generated": "2026-12-25T19:11:20+00:00",
- "session": "2026-12-25",
- "as_of_et": "14:11",
- "as_of_pt": "11:11 AM",
- "scan_generated": "2026-12-25T01:43:40+00:00",
+ "generated": "2026-12-29T20:37:19+00:00",
+ "session": "2026-12-29",
+ "as_of_et": "15:37",
+ "as_of_pt": "12:37 PM",
+ "scan_generated": "2026-12-29T04:01:13+00:00",
  "rows": [
   {
-   "ticker": "SEPN",
-   "base_high": 54.310001373291016,
-   "status": "NO DATA"
-  },
-  {
-   "ticker": "CRTO",
-   "base_high": 26.729999542236328,
-   "status": "NO DATA"
-  },
-  {
-   "ticker": "FTRE",
-   "base_high": 23.209999084472656,
-   "status": "NO DATA"
+   "ticker": "TENB",
+   "base_high": 58.720001220703125,
+   "status": "TRIGGERED",
+   "price": 59.95,
+   "orh": 59.3,
+   "trigger": 59.3,
+   "low": 57.96,
+   "pace": 0.76,
+   "pct_to_trigger": -0.0108,
+   "first_triggered": "12:37 PM",
+   "gap": -0.0048,
+   "gapped": false,
+   "pulled_back": true,
+   "confirm": "CUT",
+   "confirm_at": "12:37 PM"
   },
   {
    "ticker": "CHA",
-   "base_high": 14.319999694824219,
-   "status": "NO DATA"
+   "base_high": 14.399999618530273,
+   "status": "WAITING",
+   "price": 13.95,
+   "orh": 14.32,
+   "trigger": 14.4,
+   "low": 13.91,
+   "pace": 0.35,
+   "pct_to_trigger": 0.0323,
+   "first_triggered": null,
+   "gap": -0.0069,
+   "gapped": false,
+   "pulled_back": true,
+   "confirm": null,
+   "confirm_at": null
+  },
+  {
+   "ticker": "BGS",
+   "base_high": 4.610000133514404,
+   "status": "WAITING",
+   "price": 4.5428,
+   "orh": 4.57,
+   "trigger": 4.61,
+   "low": 4.455,
+   "pace": 0.79,
+   "pct_to_trigger": 0.0148,
+   "first_triggered": null,
+   "gap": -0.0087,
+   "gapped": false,
+   "pulled_back": true,
+   "confirm": null,
+   "confirm_at": null
   }
  ],
  "positions": [
@@ -36,33 +67,17 @@
    "date": "2026-10-06",
    "status": "STOPPED",
    "action": "Stop 18.78 was hit on 2026-10-16. Close the position if your broker hasn't already.",
-   "last": 40.0099983215332,
-   "last_date": "2026-12-24",
-   "sma10": 36.802999877929686,
-   "sma20": 34.80299978256225,
+   "last": 41.54499816894531,
+   "last_date": "2026-12-29",
+   "sma10": 38.36349983215332,
+   "sma20": 36.04224977493286,
    "exit_line": "10 SMA",
    "stop_now": 18.78,
    "target_5r": 24.959999999999987,
    "hit_5r_date": "",
-   "r_now": 19.611648855857528,
-   "pnl": 2444.199796905518,
+   "r_now": 21.10193996984987,
+   "pnl": 2629.934778442383,
    "bars": [
-    [
-     "2026-09-25",
-     18.4,
-     18.65,
-     17.64,
-     17.67,
-     5858800
-    ],
-    [
-     "2026-09-28",
-     17.14,
-     18.025,
-     17.1,
-     17.85,
-     4880400
-    ],
     [
      "2026-09-29",
      17.82,
@@ -558,6 +573,22 @@
      38.74,
      40.01,
      5126300
+    ],
+    [
+     "2026-12-28",
+     39.7,
+     40.42,
+     39.09,
+     40.38,
+     6381100
+    ],
+    [
+     "2026-12-29",
+     40.7,
+     41.69,
+     39.87,
+     41.545,
+     7071261
     ]
    ],
    "live": true
@@ -570,33 +601,17 @@
    "date": "2026-10-06",
    "status": "STOPPED",
    "action": "Stop 237.00 was hit on 2026-10-07. Close the position if your broker hasn't already.",
-   "last": 95.16999816894531,
-   "last_date": "2026-12-24",
-   "sma10": 93.90499954223633,
-   "sma20": 96.14425010681153,
+   "last": 91.02999877929688,
+   "last_date": "2026-12-29",
+   "sma10": 95.52499923706054,
+   "sma20": 96.14925003051758,
    "exit_line": "10 SMA",
    "stop_now": 237.0,
    "target_5r": 335.28,
    "hit_5r_date": "",
-   "r_now": -9.65873027051616,
-   "pnl": -1107.4700128173827,
+   "r_now": -9.911477486001415,
+   "pnl": -1136.4500085449217,
    "bars": [
-    [
-     "2026-09-25",
-     245.6,
-     246.92,
-     235.411,
-     237.33,
-     11048800
-    ],
-    [
-     "2026-09-28",
-     235.195,
-     245.35,
-     228.38,
-     231.88,
-     12762100
-    ],
     [
      "2026-09-29",
      235.18,
@@ -1092,6 +1107,22 @@
      94.52,
      95.17,
      7140500
+    ],
+    [
+     "2026-12-28",
+     91.59,
+     94.075,
+     90.3,
+     93.86,
+     12672800
+    ],
+    [
+     "2026-12-29",
+     93.875,
+     96.4786,
+     90.37,
+     91.03,
+     9125948
     ]
    ],
    "live": true

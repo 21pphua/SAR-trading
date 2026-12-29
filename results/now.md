@@ -1,8 +1,8 @@
 # SAR — current snapshot
 
-- **Snapshot taken:** Mon Dec 28, 8:01 PM PT (market closed, prices are the latest close)
+- **Snapshot taken:** Tue Dec 29, 12:37 PM PT (MARKET OPEN, prices are live)
 - **Nightly scan used for levels:** Mon Dec 28, 8:01 PM PT
-- **Last intraday check:** none today
+- **Last intraday check:** 12:37 PM PT
 
 ## Market
 
@@ -14,8 +14,8 @@
 
 | Ticker | Shares | Entry | Now | Day low | R now | P&L | Stop | Exit line | Status |
 |---|---|---|---|---|---|---|---|---|---|
-| NTSK | 121 | 19.81 | **40.38** | 39.09 | +19.97R | +2,489 | 18.78 | 10 SMA 37.49 | STOPPED |
-| NBIS | 7 | 253.38 | **93.86** | 90.30 | -9.74R | -1,117 | 237.00 | 10 SMA 94.86 | STOP HIT today (low 90.30 ≤ 237.00) |
+| NTSK | 121 | 19.81 | **41.54** | 39.87 | +21.10R | +2,630 | 18.78 | 10 SMA 37.49 | STOPPED |
+| NBIS | 7 | 253.38 | **91.03** | 90.37 | -9.91R | -1,136 | 237.00 | 10 SMA 94.86 | STOP HIT today (low 90.37 ≤ 237.00) |
 
 ## Breakouts (from last night's scan, priced now)
 
@@ -25,9 +25,9 @@ None.
 
 | Ticker | Now | Trigger | Away | Day high | Vol pace | Status |
 |---|---|---|---|---|---|---|
-| CHA | **14.30** | 14.40 | 0.7% | 14.55 | 0.94x | Waiting |
-| TENB | **57.96** | 58.72 | 1.3% | 58.02 | 0.62x | Waiting |
-| BGS | **4.54** | 4.61 | 1.5% | 4.63 | 0.63x | Waiting |
+| TENB | **59.95** | 59.30 | -1.1% | 59.99 | 0.76x | CUT (close check 12:37 PM) |
+| BGS | **4.54** | 4.61 | 1.5% | 4.59 | 0.79x | WAITING |
+| CHA | **13.95** | 14.40 | 3.2% | 14.32 | 0.35x | WAITING |
 
 ---
 Rules-based summary, not a trade signal. Check each chart before acting.
