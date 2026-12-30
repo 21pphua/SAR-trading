@@ -1,14 +1,14 @@
 {
  "format": "sar-shortlist/1",
- "generated": "2026-12-29T04:01:13+00:00",
+ "generated": "2026-12-30T02:14:06+00:00",
  "live": null,
- "scanned": 6177,
- "passed_filters": 788,
+ "scanned": 6172,
+ "passed_filters": 789,
  "regime": {
   "SPY": false,
   "QQQ": true
  },
- "breadth": 42.3,
+ "breadth": 41.5,
  "size_mult": 0.5,
  "size_note": "Half size (breadth 42% and SPY down)",
  "counter_trend": [
@@ -21,6 +21,11 @@
    "ticker": "NLST",
    "score": 76,
    "why": "50 SMA falling"
+  },
+  {
+   "ticker": "AREC",
+   "score": 75,
+   "why": "50 SMA falling; -56% from 52-week high"
   },
   {
    "ticker": "RUN",
@@ -206,8 +211,8 @@
      "note": "breakout-day low"
     }
    ],
-   "earnings_date": null,
-   "days_to_earnings": null,
+   "earnings_date": "2027-02-03",
+   "days_to_earnings": 35,
    "trend_ok": true,
    "trend_note": "uptrend",
    "sma50": 48.05879997253418,
@@ -255,14 +260,6 @@
    "wide_stop": false,
    "earnings_soon": false,
    "bars": [
-    [
-     "2025-12-29",
-     24.0,
-     24.21,
-     23.86,
-     23.95,
-     1003100
-    ],
     [
      "2025-12-30",
      23.98,
@@ -2264,7 +2261,7 @@
      2026900
     ]
    ],
-   "new": true,
+   "new": false,
    "fired": false
   },
   {
@@ -2386,8 +2383,8 @@
      "note": "breakout-day low"
     }
    ],
-   "earnings_date": null,
-   "days_to_earnings": null,
+   "earnings_date": "2027-03-30",
+   "days_to_earnings": 90,
    "trend_ok": true,
    "trend_note": "uptrend",
    "sma50": 11.818637561798095,
@@ -2427,14 +2424,6 @@
    "wide_stop": false,
    "earnings_soon": false,
    "bars": [
-    [
-     "2025-12-29",
-     10.039,
-     10.3455,
-     9.4242,
-     10.1327,
-     1866800
-    ],
     [
      "2025-12-30",
      10.1327,
@@ -4528,21 +4517,21 @@
      "note": "sell 10-30%, stop to breakeven"
     },
     {
-     "label": "Resistance 1",
-     "price": 4.730107497294556,
-     "r_multiple": 6.336974253207121,
-     "note": "prior swing high"
-    },
-    {
      "label": "+1 ADR",
      "price": 4.780844353577827,
      "r_multiple": 8.028217849674895,
      "note": ""
     },
     {
+     "label": "Resistance 1",
+     "price": 4.803018452078776,
+     "r_multiple": 8.767361045457438,
+     "note": "prior swing high"
+    },
+    {
      "label": "Resistance 2",
-     "price": 4.803017971594683,
-     "r_multiple": 8.767345029178431,
+     "price": 4.848588012529562,
+     "r_multiple": 10.286359914365569,
      "note": "prior swing high"
     },
     {
@@ -4570,13 +4559,13 @@
      "note": "breakout-day low"
     }
    ],
-   "earnings_date": null,
-   "days_to_earnings": null,
+   "earnings_date": "2027-03-02",
+   "days_to_earnings": 62,
    "trend_ok": true,
    "trend_note": "uptrend",
    "sma50": 3.3651999855041503,
-   "sma200": 3.716161637306213,
-   "pct_from_high": -0.21921482571892326,
+   "sma200": 3.7161616349220274,
+   "pct_from_high": -0.2192148953110188,
    "rs_rank": 91,
    "sector": "",
    "group": "",
@@ -4619,14 +4608,6 @@
    "wide_stop": false,
    "earnings_soon": false,
    "bars": [
-    [
-     "2025-12-29",
-     3.9896,
-     4.0856,
-     3.9808,
-     4.0507,
-     2212400
-    ],
     [
      "2025-12-30",
      4.0507,
@@ -6628,7 +6609,7 @@
      1510400
     ]
    ],
-   "new": true,
+   "new": false,
    "fired": false
   }
  ],
@@ -6652,14 +6633,6 @@
    "r_now": 19.970874823412895,
    "pnl": 2488.9701292419436,
    "bars": [
-    [
-     "2025-12-29",
-     18.13,
-     18.61,
-     18.1,
-     18.17,
-     949500
-    ],
     [
      "2025-12-30",
      18.11,
@@ -8682,14 +8655,6 @@
    "pnl": -1116.639995727539,
    "bars": [
     [
-     "2025-12-29",
-     84.45,
-     88.61,
-     84.29,
-     86.04,
-     8076100
-    ],
-    [
      "2025-12-30",
      86.375,
      86.96,
@@ -10687,20 +10652,18 @@
      94.075,
      90.3,
      93.86,
-     12619100
+     12672800
     ]
    ]
   }
  ],
  "previous": {
-  "generated": "2026-12-26T01:39:09+00:00",
+  "generated": "2026-12-29T04:01:13+00:00",
   "breakouts": [],
   "coiling": [
-   "SEPN",
-   "PRCT",
-   "CRTO",
-   "FTRE",
-   "CHA"
+   "TENB",
+   "CHA",
+   "BGS"
   ]
  }
 }

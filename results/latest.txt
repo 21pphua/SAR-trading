@@ -1,7 +1,7 @@
 
 SAR BREAKOUT SCAN
 ==============================================================================
-Scanned 6177 · with data 6174 · passed filters 788  (2026-12-29T04:01:13+00:00)
+Scanned 6172 · with data 6172 · passed filters 789  (2026-12-30T02:14:06+00:00)
 MARKET:  SPY 10<20 ✗ · QQQ 10>20 ✓  ->  UNFAVORABLE — expect a lower win rate
 
 YOUR POSITIONS (2)
@@ -22,10 +22,11 @@ COILING — setup formed, not yet broken out (3)
   CHA      36/50      14.40  -0.7%     31%  5.4%    13.93
   BGS      36/50       4.61  -1.5%     89%  5.3%     4.32  LOW-PRICED
 
-SKIPPED — COUNTER-TREND (12): scored well, but not in a long-term uptrend
+SKIPPED — COUNTER-TREND (13): scored well, but not in a long-term uptrend
 ------------------------------------------------------------------------------
   BDAI       76  50 SMA falling; below the 200 SMA; -100% from 52-week high
   NLST       76  50 SMA falling
+  AREC       75  50 SMA falling; -56% from 52-week high
   RUN        61  50 SMA falling; below the 200 SMA; -62% from 52-week high
   CRWV       58  50 SMA falling; below the 200 SMA; -58% from 52-week high
   DQ         58  50 SMA falling; below the 200 SMA; -68% from 52-week high
@@ -35,7 +36,6 @@ SKIPPED — COUNTER-TREND (12): scored well, but not in a long-term uptrend
   PRIM       50  50 SMA falling; below the 200 SMA; -63% from 52-week high
   OMER       47  below the 50 SMA; 50 SMA falling; -27% from 52-week high
   TH         46  50 SMA falling; below the 200 SMA; -38% from 52-week high
-  CRMD       44  50 SMA falling; below the 200 SMA; -53% from 52-week high
 
 FLAGS: EARNINGS = report within the next few days (gap risk) · WIDE STOP = stop farther than
 one normal day's range (size down or skip) · LOW-PRICED = under $5.
