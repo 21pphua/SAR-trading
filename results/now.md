@@ -1,8 +1,8 @@
 # SAR — current snapshot
 
-- **Snapshot taken:** Wed Dec 30, 5:59 PM PT (market closed, prices are the latest close)
+- **Snapshot taken:** Thu Dec 31, 12:24 PM PT (MARKET OPEN, prices are live)
 - **Nightly scan used for levels:** Wed Dec 30, 5:59 PM PT
-- **Last intraday check:** 12:01 PM PT
+- **Last intraday check:** 12:24 PM PT
 
 ## Market
 
@@ -14,8 +14,8 @@
 
 | Ticker | Shares | Entry | Now | Day low | R now | P&L | Stop | Exit line | Status |
 |---|---|---|---|---|---|---|---|---|---|
-| NTSK | 121 | 19.81 | **nan** | 42.05 | +nanR | +nan | 18.78 | 10 SMA 38.36 | STOPPED |
-| NBIS | 7 | 253.38 | **nan** | 87.20 | +nanR | +nan | 237.00 | 10 SMA 95.53 | STOP HIT today (low 87.20 ≤ 237.00) |
+| NTSK | 121 | 19.81 | **43.68** | 42.48 | +23.17R | +2,888 | 18.78 | 10 SMA 38.36 | STOPPED |
+| NBIS | 7 | 253.38 | **86.44** | 84.90 | -10.19R | -1,169 | 237.00 | 10 SMA 95.53 | STOP HIT today (low 84.90 ≤ 237.00) |
 
 ## Breakouts (from last night's scan, priced now)
 
@@ -25,10 +25,10 @@ None.
 
 | Ticker | Now | Trigger | Away | Day high | Vol pace | Status |
 |---|---|---|---|---|---|---|
-| OKTA | **nan** | 244.99 | nan% | 264.00 | 1.59x | Waiting |
-| BBNX | **nan** | 26.43 | nan% | 26.19 | 0.46x | Waiting |
-| SAIL | **nan** | 28.90 | nan% | 30.64 | 0.86x | Waiting |
-| FROG | **nan** | 124.12 | nan% | 126.92 | 0.58x | Waiting |
+| FROG | **124.04** | 125.10 | 0.9% | 125.10 | 0.22x | WAITING |
+| SAIL | **29.38** | 29.73 | 1.2% | 29.73 | 0.77x | ABOVE BASE |
+| BBNX | **25.64** | 26.43 | 3.1% | 25.75 | 0.26x | WAITING |
+| OKTA | **248.85** | 257.85 | 3.6% | 257.85 | 0.73x | ABOVE BASE |
 
 ---
 Rules-based summary, not a trade signal. Check each chart before acting.
