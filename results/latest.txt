@@ -1,38 +1,39 @@
 
 SAR BREAKOUT SCAN
 ==============================================================================
-Scanned 6171 · with data 6171 · passed filters 766  (2026-12-31T01:59:47+00:00)
+Scanned 6172 · with data 6172 · passed filters 743  (2027-01-01T02:09:11+00:00)
 MARKET:  SPY 10>20 ✓ · QQQ 10>20 ✓  ->  FAVORABLE
 
 YOUR POSITIONS (2)
 ------------------------------------------------------------------------------
-  NTSK   STOPPED      121 sh  last    41.49  +21.0R  +$2,623
+  NTSK   STOPPED      121 sh  last    44.88  +24.3R  +$3,033
            Stop 18.78 was hit on 2026-10-16. Close the position if your broker hasn't already.
-  NBIS   STOPPED        7 sh  last    91.11   -9.9R  -$1,136
+  NBIS   STOPPED        7 sh  last    88.20  -10.1R  -$1,156
            Stop 237.00 was hit on 2026-10-07. Close the position if your broker hasn't already.
 
-BREAKOUTS (0)
+BREAKOUTS (1)
 ------------------------------------------------------------------------------
-  none today
+  TICKER  SCORE  VERDICT    ENTRY     STOP    R%       5R       MM  VOLx  RS  FLAGS
+  OKTA       76  Take     254.05   247.99  2.4%   284.35   304.30  1.62  98
 
-COILING — setup formed, not yet broken out (4)
+COILING — setup formed, not yet broken out (1)
 ------------------------------------------------------------------------------
   TICKER   PREP    ALERT >    GAP  RUN-UP   ADR   10 SMA  FLAGS
-  OKTA     38/50     244.99  -1.0%     28%  6.3%   223.79
-  BBNX     36/50      26.43  -1.7%     31%  7.6%    25.31
-  SAIL     35/50      28.90  -2.4%     30%  6.5%    26.96
-  FROG     35/50     124.12  -2.9%     57%  5.5%   116.55
+  ZS       50/50     309.58  -1.7%     41%  5.0%   284.91
 
-SKIPPED — COUNTER-TREND (8): scored well, but not in a long-term uptrend
+WIDE STOP — watch only (2): broke out, but the stop is farther than a normal day
 ------------------------------------------------------------------------------
-  SEED       77  50 SMA falling; -32% from 52-week high
-  OMER       56  below the 50 SMA; 50 SMA falling; -26% from 52-week high
-  PRIM       56  50 SMA falling; below the 200 SMA; -63% from 52-week high
-  CSQR       51  50 SMA falling; -27% from 52-week high
-  TH         51  50 SMA falling; below the 200 SMA; -38% from 52-week high
-  CRMD       50  50 SMA falling; below the 200 SMA; -51% from 52-week high
-  ACDC       45  50 SMA falling; below the 200 SMA; -55% from 52-week high
-  CRWV       43  50 SMA falling; below the 200 SMA; -59% from 52-week high
+  RBRK       76  entry 164.62  stop 152.10  (1.1x ADR)
+  BB         75  entry 14.46  stop 13.53  (1.0x ADR)
+
+SKIPPED — COUNTER-TREND (6): scored well, but not in a long-term uptrend
+------------------------------------------------------------------------------
+  JLHL       82  -67% from 52-week high
+  DFLI       76  50 SMA falling; below the 200 SMA; -89% from 52-week high
+  BLZE       66  50 SMA falling; -55% from 52-week high
+  OMER       62  below the 50 SMA; 50 SMA falling; -27% from 52-week high
+  VITL       56  50 SMA falling; below the 200 SMA; -69% from 52-week high
+  APP        40  -28% from 52-week high
 
 FLAGS: EARNINGS = report within the next few days (gap risk) · WIDE STOP = stop farther than
 one normal day's range (size down or skip) · LOW-PRICED = under $5.
