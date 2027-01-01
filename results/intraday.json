@@ -1,78 +1,15 @@
 {
  "format": "sar-intraday/1",
- "generated": "2026-12-31T20:24:15+00:00",
- "session": "2026-12-31",
- "as_of_et": "15:24",
- "as_of_pt": "12:24 PM",
- "scan_generated": "2026-12-31T01:59:47+00:00",
+ "generated": "2027-01-01T20:40:17+00:00",
+ "session": "2027-01-01",
+ "as_of_et": "15:40",
+ "as_of_pt": "12:40 PM",
+ "scan_generated": "2027-01-01T02:09:11+00:00",
  "rows": [
   {
-   "ticker": "OKTA",
-   "base_high": 244.99000549316406,
-   "status": "ABOVE BASE",
-   "price": 248.845,
-   "orh": 257.8452,
-   "trigger": 257.8452,
-   "low": 244.16,
-   "pace": 0.73,
-   "pct_to_trigger": 0.0362,
-   "first_triggered": null,
-   "gap": 0.0349,
-   "gapped": false,
-   "pulled_back": true,
-   "confirm": null,
-   "confirm_at": null
-  },
-  {
-   "ticker": "BBNX",
-   "base_high": 26.43000030517578,
-   "status": "WAITING",
-   "price": 25.64,
-   "orh": 25.645,
-   "trigger": 26.43,
-   "low": 24.9502,
-   "pace": 0.26,
-   "pct_to_trigger": 0.0308,
-   "first_triggered": null,
-   "gap": -0.0443,
-   "gapped": false,
-   "pulled_back": true,
-   "confirm": null,
-   "confirm_at": null
-  },
-  {
-   "ticker": "SAIL",
-   "base_high": 28.899999618530273,
-   "status": "ABOVE BASE",
-   "price": 29.3847,
-   "orh": 29.73,
-   "trigger": 29.73,
-   "low": 28.53,
-   "pace": 0.77,
-   "pct_to_trigger": 0.0118,
-   "first_triggered": null,
-   "gap": 0.0266,
-   "gapped": false,
-   "pulled_back": true,
-   "confirm": null,
-   "confirm_at": null
-  },
-  {
-   "ticker": "FROG",
-   "base_high": 124.12000274658203,
-   "status": "WAITING",
-   "price": 124.04,
-   "orh": 125.1,
-   "trigger": 125.1,
-   "low": 122.1084,
-   "pace": 0.22,
-   "pct_to_trigger": 0.0085,
-   "first_triggered": null,
-   "gap": 0.0024,
-   "gapped": false,
-   "pulled_back": true,
-   "confirm": null,
-   "confirm_at": null
+   "ticker": "ZS",
+   "base_high": 309.5799865722656,
+   "status": "NO DATA"
   }
  ],
  "positions": [
@@ -84,25 +21,17 @@
    "date": "2026-10-06",
    "status": "STOPPED",
    "action": "Stop 18.78 was hit on 2026-10-16. Close the position if your broker hasn't already.",
-   "last": 43.68000030517578,
+   "last": 43.720001220703125,
    "last_date": "2026-12-31",
-   "sma10": 40.24100036621094,
-   "sma20": 37.6670000076294,
+   "sma10": 40.24500045776367,
+   "sma20": 37.66900005340576,
    "exit_line": "10 SMA",
    "stop_now": 18.78,
    "target_5r": 24.959999999999987,
    "hit_5r_date": "",
-   "r_now": 23.17475757784062,
-   "pnl": 2888.2700369262698,
+   "r_now": 23.21359341815843,
+   "pnl": 2893.1101477050784,
    "bars": [
-    [
-     "2026-09-30",
-     17.31,
-     17.715,
-     17.06,
-     17.44,
-     4260800
-    ],
     [
      "2026-10-01",
      17.65,
@@ -609,11 +538,11 @@
     ],
     [
      "2026-12-31",
-     44.92,
-     45.1948,
-     42.49,
-     43.68,
-     6288426
+     44.95,
+     45.3,
+     42.48,
+     43.72,
+     8893300
     ]
    ],
    "live": true
@@ -626,25 +555,17 @@
    "date": "2026-10-06",
    "status": "STOPPED",
    "action": "Stop 237.00 was hit on 2026-10-07. Close the position if your broker hasn't already.",
-   "last": 86.44000244140625,
+   "last": 85.94000244140625,
    "last_date": "2026-12-31",
-   "sma10": 95.09999923706054,
-   "sma20": 94.58725013732911,
+   "sma10": 95.04999923706055,
+   "sma20": 94.5622501373291,
    "exit_line": "10 SMA",
    "stop_now": 237.0,
    "target_5r": 335.28,
    "hit_5r_date": "",
-   "r_now": -10.191697042649194,
-   "pnl": -1168.579982910156,
+   "r_now": -10.222222073174224,
+   "pnl": -1172.079982910156,
    "bars": [
-    [
-     "2026-09-30",
-     243.655,
-     250.48,
-     235.06,
-     235.88,
-     14717700
-    ],
     [
      "2026-10-01",
      236.18,
@@ -1151,11 +1072,11 @@
     ],
     [
      "2026-12-31",
-     87.93,
-     89.2699,
+     87.88,
+     89.27,
      84.9,
-     86.44,
-     10182937
+     85.94,
+     13047400
     ]
    ],
    "live": true
