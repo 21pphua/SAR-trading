@@ -1,0 +1,33 @@
+
+SAR BREAKOUT SCAN
+==============================================================================
+Scanned 6172 · with data 6172 · passed filters 723  (2027-01-02T02:14:55+00:00)
+MARKET:  SPY 10>20 ✓ · QQQ 10>20 ✓  ->  FAVORABLE
+
+YOUR POSITIONS (2)
+------------------------------------------------------------------------------
+  NTSK   STOPPED      121 sh  last    43.72  +23.2R  +$2,893
+           Stop 18.78 was hit on 2026-10-16. Close the position if your broker hasn't already.
+  NBIS   STOPPED        7 sh  last    85.94  -10.2R  -$1,172
+           Stop 237.00 was hit on 2026-10-07. Close the position if your broker hasn't already.
+
+BREAKOUTS (0)
+------------------------------------------------------------------------------
+  none today
+
+COILING — setup formed, not yet broken out (4)
+------------------------------------------------------------------------------
+  TICKER   PREP    ALERT >    GAP  RUN-UP   ADR   10 SMA  FLAGS
+  SLGL     45/50     267.00   0.4%    402%  7.5%   253.35  BROKE ON LOW VOLUME ·
+  RCEL     35/50      20.55  -2.6%     36%  6.0%    19.39
+  SPWH     36/50       2.91  -1.0%     30%  7.1%     2.74  LOW-PRICED
+  FROG     36/50     126.92  -1.7%     57%  5.2%   119.66
+
+SKIPPED — COUNTER-TREND (1): scored well, but not in a long-term uptrend
+------------------------------------------------------------------------------
+  ACDC       82  50 SMA falling; below the 200 SMA; -54% from 52-week high
+
+FLAGS: EARNINGS = report within the next few days (gap risk) · WIDE STOP = stop farther than
+one normal day's range (size down or skip) · LOW-PRICED = under $5.
+Rules-based rating only — not a trade signal. Verify each chart before acting.
+
